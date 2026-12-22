@@ -1,0 +1,1 @@
+import{r as e}from"./http-UG9ckEoR.js";import{G as t,q as n}from"./index-D1xvIwH_.js";var r=r=>{if(r.pathname!==`/api/estate`||r.method!==`GET`)return null;let i=r.param(`kind`);return n(i)?e(t(i)):null};export{r as handle};

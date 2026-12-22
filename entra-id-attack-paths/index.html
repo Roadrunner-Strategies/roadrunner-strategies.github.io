@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entra ID Attack Paths to Global Admin | RoadRunner Secure</title>
+  <meta name="description" content="Find the routes from an ordinary account, a guest, an app or a provider to Global Administrator in Entra ID, and the changes that close them.">
+  <meta property="og:site_name" content="RoadRunner Secure">
+  <meta property="og:title" content="Entra ID Attack Paths to Global Admin | RoadRunner Secure">
+  <meta property="og:description" content="Find the routes from an ordinary account, a guest, an app or a provider to Global Administrator in Entra ID, and the changes that close them.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://roadrunner-strategies.github.io/entra-id-attack-paths/">
+  <meta property="og:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta name="twitter:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="theme-color" content="#070708"><meta name="color-scheme" content="only dark">
+  <link rel="icon" href="/assets/roadrunner-favicon.svg?v=rr-logo-20260802-1" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=rr-logo-20260802-1" sizes="32x32" type="image/png">
+  <link rel="alternate icon" href="/favicon.ico?v=rr-logo-20260802-1">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
+  <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+      <nav class="nav" aria-label="Main"><a href="/platform/">How it works</a><details class="drop"><summary aria-current="true">Solutions</summary><div class="drop-list"><a href="/microsoft-security/">What it checks</a><a href="/entra-id-attack-paths/" aria-current="page">Entra ID attack paths</a><a href="/conditional-access/">Conditional Access</a><a href="/on-prem-attack-paths/">Active Directory</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/">AI-agent attacks</a></div></details><a href="/security/">Your data</a><a href="/partners/">For MSPs</a><a href="/pricing/">How to buy</a><a href="/demo/">Live demo</a></nav>
+      <a class="btn btn-primary" href="/contact/">Book a walkthrough</a>
+      <details class="menu"><summary><span class="menu-open">Menu</span><span class="menu-shut">Close</span></summary><nav aria-label="Menu"><a href="/platform/">How it works</a><a href="/microsoft-security/">What it checks</a><a href="/security/">Your data</a><a href="/pricing/">How to buy</a><a href="/entra-id-attack-paths/" aria-current="page">Entra ID attack paths</a><a href="/on-prem-attack-paths/">Active Directory</a><a href="/conditional-access/">Conditional Access</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/">AI-agent attacks</a><a href="/partners/">For MSPs</a><p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a><a class="btn btn-line" href="/demo/">Open the live demo</a></p></nav></details>
+    </div>
+  </header>
+  <main id="main">
+<section class="sec scene scene-bridges scene-pin scene-opens" aria-labelledby="h1" data-scene="bridges" data-src="/assets/scenes/bridges.js?v=fc77debfdc">
+  <div class="scene-track"><div class="scene-view">
+    <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">Entra ID attack paths</h1><p>How one ordinary account could reach Global Administrator, and what stops&nbsp;it.</p><p class="actions"><a class="btn btn-primary" href="/demo/attack-paths/">See attack paths in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>It starts with one account</h2><p>For example, an attacker gets into an ordinary account. It isn’t an administrator, but it owns a&nbsp;group.</p></div><div class="d-beat" aria-hidden="true"><h2>Every permission is a bridge</h2><p>The group has a role that lets it change apps, and one of those apps can hand out Global Administrator.</p></div><div class="d-beat" aria-hidden="true"><h2>Your team cuts one</h2><p>RoadRunner Secure maps the routes and puts first the change that closes the most of&nbsp;them.</p></div><div class="d-beat" aria-hidden="true"><h2>The route ends here</h2><p>The same attacker can’t get across. The next read of Entra ID checks that the route is&nbsp;gone.</p></div></div></div></div>
+    <div class="scene-labels" aria-hidden="true"><ul class="b-names"><li>Ordinary account</li><li>Group</li><li>App</li><li>Global Administrator</li></ul></div>
+  </div></div>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
+      <li><span class="track-when">It starts with one account</span><div class="track-what">For example, an attacker gets into an ordinary account. It isn’t an administrator, but it owns a&nbsp;group.</div></li>
+      <li><span class="track-when">Every permission is a bridge</span><div class="track-what">The group has a role that lets it change apps, and one of those apps can hand out Global Administrator.</div></li>
+      <li><span class="track-when">Your team cuts one</span><div class="track-what">RoadRunner Secure maps the routes and puts first the change that closes the most of&nbsp;them.</div></li>
+      <li><span class="track-when">The route ends here</span><div class="track-what">The same attacker can’t get across. The next read of Entra ID checks that the route is&nbsp;gone.</div></li>
+    </ol></div></div></div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>How a route runs</h2><p>Routes can be shorter. In the demo, a shared admin account without MFA leads straight to the&nbsp;top.</p></div>
+    <figure class="routes" data-seq>
+      <div class="routes-head" aria-hidden="true"><p>Where it&nbsp;starts</p><p>The&nbsp;top</p></div>
+      <ol>
+        <li class="" style="--d:0"><span class="r-node r-from"><strong>admin-kms</strong><span>Shared account, no MFA</span></span><span class="r-link r-cut"><i class="r-line"></i><i class="r-gap"></i><b class="r-mark"></b><span class="r-step">standing role</span></span><span class="r-node r-to"><strong>Global Administrator</strong><span>Entra ID</span><em>Closed</em></span></li>
+        <li class="" style="--d:1"><span class="r-node r-from"><strong>calverstock-support</strong><span>A former provider’s account</span></span><span class="r-link r-cut"><i class="r-line"></i><i class="r-gap"></i><b class="r-mark"></b><span class="r-step">standing role</span></span><span class="r-node r-to"><strong>Global Administrator</strong><span>Entra ID</span><em>Closed</em></span></li>
+        <li class="" style="--d:2"><span class="r-node r-from"><strong>Portmoor Logistics</strong><span>Guest from a partner company</span></span><span class="r-link r-cut"><i class="r-line"></i><i class="r-gap"></i><b class="r-mark"></b><span class="r-step">standing role</span></span><span class="r-node r-to"><strong>Privileged Role Administrator</strong><span>Entra ID</span><em>Closed</em></span></li>
+      </ol>
+      <figcaption>The green mark is the change that closes each&nbsp;route.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec deep">
+  <div class="wrap">
+    <div class="head"><h2>Three routes to the top</h2><p>In this example, three accounts are one step from the most powerful roles.</p></div>
+    <div class="story" data-story>
+    <div class="chapter"><div class="chapter-text">
+      <div class="beat" data-at="276,290,1128,178" data-phone="14,572,362,126" style="--hl:var(--red)"><h3>Where the routes start</h3><p>A <span class="k">shared admin account with no MFA</span>. A former provider’s account that is still there, synced from Active Directory. A guest from a partner company.</p><p>Each one is a single step from Global Administrator or Privileged Role Administrator.</p></div>
+      <div class="beat" data-at="275,471,598,42" data-phone="16,281,358,106" style="--hl:var(--amber)"><h3>How they’re ranked</h3><p>Shorter routes rank higher, and <span class="k">the starting account and the role</span> move the score up or down. The list says how it scores, so you can check&nbsp;it.</p></div>
+      <div class="beat" data-at="1160,288,243,182" data-phone="14,672,300,28" style="--hl:var(--green)"><h3>What closes them</h3><p>Each route names <span class="k">the cut that closes it</span>. Here, the same kind of change closes all three: a standing admin role becomes one that has to be activated when it’s&nbsp;needed.</p></div>
+      <div class="beat" style="--hl:var(--blue)"><p>The cut plan puts first the changes that break the most routes, and shows the effort and the risk of each. The graph and the Active Directory routes are the other tabs in the live&nbsp;demo.</p></div>
+    </div><figure class="shot" data-name="Attack paths">
+      <a href="/demo/attack-paths/" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/attack-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/attack-v172e.webp" width="1440" height="900" alt="Attack paths: three routes to Tier 0. A shared admin account without MFA and a former provider’s account synced from Active Directory each reach Global Administrator; a guest from a partner company reaches Privileged Role Administrator. Each row names the cut that closes it." loading="lazy" decoding="async"></picture></a>
+    </figure></div>
+  </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>What it maps</h2></div>
+    <table class="table table-pair">
+      <thead><tr><th scope="col">Area</th><th scope="col">What it reads</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Admin roles</th><td>Who holds each privileged role, whether it’s permanent or has to be activated, and whether activating it needs approval</td></tr>
+        <tr><th scope="row">Groups</th><td>Groups that hand out privileged roles, and their&nbsp;owners</td></tr>
+        <tr><th scope="row">Administrative units</th><td>Admin roles limited to part of the directory, and how far they&nbsp;reach</td></tr>
+        <tr><th scope="row">Apps</th><td>App registrations and service principals, their owners, high-risk Graph permissions, and credentials that have expired or last longer than two&nbsp;years</td></tr>
+        <tr><th scope="row">Guests and providers</th><td>Guests and outside providers that hold privileged roles</td></tr>
+        <tr><th scope="row">MFA</th><td>Whether each account on a route has MFA registered</td></tr>
+        <tr><th scope="row">Active Directory</th><td>Accounts synced from your own domain, once the Active Directory script has run, so a route can start on your servers and end in Microsoft&nbsp;365</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>Questions you can ask</h2><p>The attack path graph has 13 ready-made questions, answered from your own tenant. Six of&nbsp;them:</p></div>
+    <table class="table table-pair table-code">
+      <thead><tr><th scope="col">Question</th><th scope="col">What it shows</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who can reset a Global Admin’s password?</th><td>The roles and people who could take over a Global Administrator by resetting their password</td></tr>
+        <tr><th scope="row">Who can add credentials to admin apps?</th><td>Anyone who can add a secret or certificate to an app that holds your most powerful rights</td></tr>
+        <tr><th scope="row">Which guests can reach the top?</th><td>Guest accounts with a route to your most powerful roles</td></tr>
+        <tr><th scope="row">Which roles need no approval?</th><td>Roles people can activate that reach the top without a second approver. This one needs Entra ID&nbsp;P2.</td></tr>
+        <tr><th scope="row">Which managed identities hold Owner?</th><td>Managed identities with Owner, User Access Administrator or Contributor in Azure, and what runs as&nbsp;them</td></tr>
+        <tr><th scope="row">Which on-prem accounts reach the cloud?</th><td>Active Directory accounts whose synced cloud account reaches a top role, once the Active Directory script has&nbsp;run</td></tr>
+      </tbody>
+    </table>
+    <p class="after">The other seven include the shortest routes to Global Administrator and the devices registered to your top administrators. <a href="/demo/attack-paths/?view=graph">Try them in the&nbsp;demo</a></p>
+  </div>
+</section>
+
+<section class="sec wash">
+  <div class="wrap">
+    <div class="open">
+      <h2>When a route is closed</h2>
+      <div class="cols">
+        <p>A route leaves the list when the next read of Entra ID no longer finds it. Saying the change was made doesn’t remove&nbsp;it.</p>
+        <p>Every night, it also checks whether the starting accounts of your top ten routes signed in during the last 30&nbsp;days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>Short answers</h2></div>
+    <dl class="faq"><div><dt>Is this a penetration test?</dt><dd>No. It reads your configuration and never tries an attack, so there’s no risk to anything you&nbsp;run.</dd></div><div><dt>Why not just use Entra?</dt><dd>Use both. Entra’s advice covers Entra. RoadRunner Secure also joins Entra ID to your Active Directory, so it finds routes that start on your own servers, and ranks each route against everything else on your&nbsp;list.</dd></div><div><dt>Do we need Entra ID P2?</dt><dd>No. Routes are mapped on any plan. Risky users and roles that have to be activated need Entra ID P2, and without it those show as not&nbsp;read.</dd></div><div><dt>Does it need Global Admin?</dt><dd>To approve its read-only permissions when it’s installed, and again if an update adds one. After that it reads with its own identity and never changes a setting.</dd></div></dl>
+  </div>
+</section>
+
+<section class="sec ask">
+  <div class="wrap">
+    <div><h2>Find your routes</h2><p>The demo shows every route, ranked, with the change that closes it. A walkthrough takes 30 minutes.</p></div>
+    <p class="actions"><a class="btn btn-primary" href="/demo/attack-paths/">See attack paths in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p>
+  </div>
+</section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-about">
+          <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+          <p>Finds the ways into your Microsoft environment every morning, and shows your team how to close them.</p>
+          <a class="btn btn-line" href="/contact/">Book a walkthrough</a>
+        </div>
+        <nav aria-labelledby="foot-product"><h2 id="foot-product">Product</h2><ul><li><a href="/platform/">How it works</a></li><li><a href="/microsoft-security/">What it checks</a></li><li><a href="/security/">Your data</a></li><li><a href="/pricing/">How to buy</a></li><li><a href="/demo/">Live demo</a></li></ul></nav>
+        <nav aria-labelledby="foot-solutions"><h2 id="foot-solutions">Solutions</h2><ul><li><a href="/entra-id-attack-paths/" aria-current="page">Entra ID attack paths</a></li><li><a href="/on-prem-attack-paths/">Active Directory</a></li><li><a href="/conditional-access/">Conditional Access</a></li><li><a href="/secure-score/">Secure Score</a></li><li><a href="/cmmc-level-2-readiness/">CMMC readiness</a></li><li><a href="/ai-agent-attacks/">AI-agent attacks</a></li></ul></nav>
+        <nav aria-labelledby="foot-company"><h2 id="foot-company">Company</h2><ul><li><a href="/partners/">For MSPs</a></li><li><a href="/contact/">Contact</a></li><li><a href="mailto:drew@roadrunnersecure.com">Email us</a></li></ul></nav>
+      </div>
+      <div class="foot-end"><p>&copy; 2026 RoadRunner Strategies, LLC</p><p>Kestrel Marine Supply, the company in the demo, is fictional.</p></div>
+      <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
+    </div>
+  </footer>
+  <script src="/script.js?v=8a435d45dd" defer></script>
+</body>
+</html>

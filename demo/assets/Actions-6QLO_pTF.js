@@ -1,0 +1,1 @@
+import{c as e,r as t}from"./chunk-YDNE64FV-1gw3-oZJ.js";import{t as n}from"./workbench-DwqUqih-.js";import{t as r}from"./jsx-runtime-NmdJFA-0.js";var i=r();function a(){let{search:r,hash:a}=e();return(0,i.jsx)(t,{to:{pathname:`/workbench`,search:n(r),hash:a},replace:!0})}export{a as Actions};

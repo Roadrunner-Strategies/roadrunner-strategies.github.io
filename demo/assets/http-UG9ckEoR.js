@@ -1,0 +1,1 @@
+var e=`synthetic-demo`,t=(t,n=200)=>new Response(JSON.stringify(t),{status:n,headers:{"Content-Type":`application/json`,"X-RoadRunner-Data-Mode":e}}),n=e=>new Promise(t=>setTimeout(t,e));export{n,t as r,e as t};

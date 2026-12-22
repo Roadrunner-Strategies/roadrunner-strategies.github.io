@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Active Directory Security Assessment | RoadRunner Secure</title>
+  <meta name="description" content="A read-only Active Directory assessment: routes to Domain Admin, certificate services (ESC1 to ESC9), delegation, Kerberoasting, Tier 0 and DC hardening.">
+  <meta property="og:site_name" content="RoadRunner Secure">
+  <meta property="og:title" content="Active Directory Security Assessment | RoadRunner Secure">
+  <meta property="og:description" content="A read-only Active Directory assessment: routes to Domain Admin, certificate services (ESC1 to ESC9), delegation, Kerberoasting, Tier 0 and DC hardening.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://roadrunner-strategies.github.io/on-prem-attack-paths/">
+  <meta property="og:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta name="twitter:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="theme-color" content="#070708"><meta name="color-scheme" content="only dark">
+  <link rel="icon" href="/assets/roadrunner-favicon.svg?v=rr-logo-20260802-1" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=rr-logo-20260802-1" sizes="32x32" type="image/png">
+  <link rel="alternate icon" href="/favicon.ico?v=rr-logo-20260802-1">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
+  <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+      <nav class="nav" aria-label="Main"><a href="/platform/">How it works</a><details class="drop"><summary aria-current="true">Solutions</summary><div class="drop-list"><a href="/microsoft-security/">What it checks</a><a href="/entra-id-attack-paths/">Entra ID attack paths</a><a href="/conditional-access/">Conditional Access</a><a href="/on-prem-attack-paths/" aria-current="page">Active Directory</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/">AI-agent attacks</a></div></details><a href="/security/">Your data</a><a href="/partners/">For MSPs</a><a href="/pricing/">How to buy</a><a href="/demo/">Live demo</a></nav>
+      <a class="btn btn-primary" href="/contact/">Book a walkthrough</a>
+      <details class="menu"><summary><span class="menu-open">Menu</span><span class="menu-shut">Close</span></summary><nav aria-label="Menu"><a href="/platform/">How it works</a><a href="/microsoft-security/">What it checks</a><a href="/security/">Your data</a><a href="/pricing/">How to buy</a><a href="/entra-id-attack-paths/">Entra ID attack paths</a><a href="/on-prem-attack-paths/" aria-current="page">Active Directory</a><a href="/conditional-access/">Conditional Access</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/">AI-agent attacks</a><a href="/partners/">For MSPs</a><p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a><a class="btn btn-line" href="/demo/">Open the live demo</a></p></nav></details>
+    </div>
+  </header>
+  <main id="main">
+<section class="sec scene scene-tunnel scene-pin scene-opens" aria-labelledby="h1" data-scene="tunnel" data-src="/assets/scenes/tunnel.js?v=15df4a3b3b">
+  <div class="scene-track"><div class="scene-view">
+    <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">Active Directory security</h1><p>An ordinary account can have a hidden way to your domain controllers. A read-only script maps it, and your team closes&nbsp;it.</p><p class="actions"><a class="btn btn-primary" href="/demo/onprem/">See it in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>It starts with any account</h2><p>In this example, any user in the domain can request a ticket for <span class='one'>svc-backup</span> and try to crack its password offline.</p></div><div class="d-beat" aria-hidden="true"><h2>And it leads to the top</h2><p>That account has full control over the folder that holds the <span class='one'>domain controllers</span>.</p></div><div class="d-beat" aria-hidden="true"><h2>One permission holds it open</h2><p>Your team removes it, and the route closes. You can simulate the change&nbsp;first.</p></div><div class="d-beat" aria-hidden="true"><h2>The next one hits a wall</h2><p>The next time your team runs the script, it checks that the route is&nbsp;gone.</p></div></div></div></div>
+    <div class="scene-labels" aria-hidden="true"></div>
+  </div></div>
+  <div class="scene-plain"><div class="wrap"><div class="head"><h2>How a route runs</h2><p>Here, any user in the domain can reach the domain controllers in two&nbsp;steps.</p></div>
+    <figure class="routes" data-seq>
+      <div class="routes-head" aria-hidden="true"><p>Where it&nbsp;starts</p><p>The&nbsp;top</p></div>
+      <ol>
+        <li class="r-long" style="--d:0"><span class="r-node r-from"><strong>Any domain user</strong><span>No admin rights needed</span></span><span class="r-link"><i class="r-line"></i><span class="r-step">cracks its password</span></span><span class="r-node r-via"><strong>svc-backup</strong><span>Backup account</span></span><span class="r-link r-cut"><i class="r-line"></i><i class="r-gap"></i><b class="r-mark"></b><span class="r-step">full control</span></span><span class="r-node r-to"><strong>Domain Controllers OU</strong><span>Active Directory</span><em>Closed</em></span></li>
+      </ol>
+      <figcaption>The green mark is the change that closes the&nbsp;route.</figcaption>
+    </figure></div></div>
+</section>
+
+<section class="sec deep">
+  <div class="wrap">
+    <div class="head"><h2>One account, one step away</h2><p>In this example, the script found an account one step from the domain controllers.</p></div>
+    <div class="story" data-story>
+    <div class="chapter"><div class="chapter-text">
+      <div class="beat" data-at="78,118,604,122" data-phone="28,428,334,272" style="--hl:var(--red)"><h3>The way in</h3><p>Any user in the domain can <span class="k">request a ticket for svc-backup</span>, a backup account, and try to crack its password offline.</p></div>
+      <div class="beat" data-at="424,150,634,92" data-phone="28,320,334,102" style="--hl:var(--amber)"><h3>Where it leads</h3><p>That account has <span class="k">full control over the folder</span> that holds the domain controllers.</p></div>
+      <div class="beat" data-at="10,444,282,142" data-phone="50,700,160,34" style="--hl:var(--green)"><h3>What closes it</h3><p><span class="k">Removing one permission</span> closes the route. You can simulate the change in the app before anyone makes&nbsp;it.</p></div>
+      <div class="beat" style="--hl:var(--blue)"><p>The next time the script runs, it checks that the route is&nbsp;gone.</p></div>
+    </div><figure class="shot" data-name="Active Directory route map">
+      <a href="/demo/onprem/?view=graph" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/ad-route-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/ad-route-v172e.webp" width="1128" height="599" alt="A route map: any domain user can crack the password of svc-backup, which has full control of the Domain Controllers organizational unit. The fix plan is to remove that permission." loading="lazy" decoding="async"></picture></a>
+    </figure></div>
+  </div>
+  </div>
+</section>
+
+<section class="sec wash">
+  <div class="wrap">
+    <div class="head"><h2>What the script checks</h2><p>It has 13 parts. Quick mode runs the first three. If a part fails, the others still run, and the app says which one&nbsp;failed.</p></div>
+    <table class="table table-pair table-tight">
+      <thead><tr><th scope="col">Part</th><th scope="col">What it reads</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Attack paths</th><td>Delegation, accounts whose passwords can be cracked offline (Kerberoasting and AS-REP roasting), SID history, and rights over AdminSDHolder, Domain Admins and the domain controllers</td></tr>
+        <tr><th scope="row">Privileged groups</th><td>Who holds Domain, Enterprise and Schema Admin, the operator groups, the age of the krbtgt password, and admins who are inactive or outside Protected Users</td></tr>
+        <tr><th scope="row">Password policy</th><td>Password, lockout and history settings, and reversible encryption</td></tr>
+        <tr><th scope="row">Permissions</th><td>Who can replicate passwords (DCSync), and who can change privileged groups, domain controllers, krbtgt and linked Group&nbsp;Policy</td></tr>
+        <tr><th scope="row">Local admin passwords</th><td>Whether LAPS manages them, and on how many computers</td></tr>
+        <tr><th scope="row">Stale accounts</th><td>Accounts and computers nobody uses, old operating systems, duplicate service names, and passwords left in descriptions</td></tr>
+        <tr><th scope="row">Certificate services</th><td>Certificate templates and CA settings that could be abused, from ESC1 to&nbsp;ESC9</td></tr>
+        <tr><th scope="row">Trusts</th><td>SID filtering, RC4, delegation across trusts and selective authentication</td></tr>
+        <tr><th scope="row">Group Policy</th><td>Who can edit policies, passwords stored in SYSVOL, user rights on domain controllers, and Kerberos policy</td></tr>
+        <tr><th scope="row">Hardening</th><td>LDAP signing and channel binding, SMB, NTLM and LSA settings, the Print Spooler, machine account quota and weak fine-grained password policies</td></tr>
+        <tr><th scope="row">Health</th><td>Replication, backups, time, FSMO roles, DNS and the Recycle&nbsp;Bin</td></tr>
+        <tr><th scope="row">Layout</th><td>Domains, sites, subnets, domain controllers and&nbsp;trusts</td></tr>
+        <tr><th scope="row">Event logs</th><td>Seven days of security events, such as additions to privileged groups and bursts of failed sign-ins, and whether auditing is&nbsp;on</td></tr>
+      </tbody>
+    </table>
+    <p class="after">Each finding cites Microsoft’s guidance and, where they apply, CIS, the ASD, NSA and CISA guidance on Active Directory, and MITRE ATT&amp;CK.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="open">
+      <h2>Running it</h2>
+      <div class="run">
+        <p>It needs Windows PowerShell 5.1 or later with the ActiveDirectory and GroupPolicy modules, on a computer joined to the domain. It’s one readable file, so your AD administrator can go through it&nbsp;first.</p>
+        <pre class="code"><code>.\rrsecure-onprem-collector.ps1 <span>-ValidateOnly</span>
+.\rrsecure-onprem-collector.ps1 <span>-Mode Full</span> <span>-OutputPath .\rr-onprem.json</span></code></pre>
+        <p>The first line checks that everything it needs is there. The second writes one JSON file on your computer. Nothing is sent anywhere: you open the file, and if you’re happy with it, upload it to your own RoadRunner Secure&nbsp;app.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>What it doesn’t do</h2></div>
+    <table class="table table-pair">
+      <thead><tr><th scope="col">It doesn’t</th><th scope="col">Details</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Change anything</th><td>No object, group or setting in the directory is modified.</td></tr>
+        <tr><th scope="row">Read passwords</th><td>It never reads password hashes or LAPS passwords. If it finds a password left in a description or in SYSVOL, it records where, never the password.</td></tr>
+        <tr><th scope="row">Stay behind</th><td>No software, scheduled task or open port is left on your servers.</td></tr>
+        <tr><th scope="row">See everything</th><td>It doesn’t collect who is logged on where, or who is a local administrator on each computer. Routes that depend on those won’t&nbsp;appear.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec wash">
+  <div class="wrap">
+    <div class="head"><h2>Short answers</h2></div>
+    <dl class="faq"><div><dt>Does it need Domain Admin?</dt><dd>No. An account that can read the directory covers most of it. Some permission checks see more with delegated read access, the domain controller checks need Remote Registry, and reading their event logs usually needs more than a standard account.</dd></div><div><dt>Is this BloodHound?</dt><dd>No. BloodHound is a graph tool for specialists, and it also collects who is logged on where, which this script doesn’t. RoadRunner Secure turns the routes it finds into ranked work with steps, next to the rest of your Microsoft list.</dd></div><div><dt>How often does it run?</dt><dd>When your team runs it. The script never schedules itself, so Active Directory is as current as the last file you uploaded.</dd></div></dl>
+  </div>
+</section>
+
+<section class="sec ask">
+  <div class="wrap">
+    <div><h2>Show your AD administrator</h2><p>The demo has the full result: the route map, the layout, the fixes and a comparison between two&nbsp;runs.</p></div>
+    <p class="actions"><a class="btn btn-primary" href="/demo/onprem/">See it in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p>
+  </div>
+</section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-about">
+          <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+          <p>Finds the ways into your Microsoft environment every morning, and shows your team how to close them.</p>
+          <a class="btn btn-line" href="/contact/">Book a walkthrough</a>
+        </div>
+        <nav aria-labelledby="foot-product"><h2 id="foot-product">Product</h2><ul><li><a href="/platform/">How it works</a></li><li><a href="/microsoft-security/">What it checks</a></li><li><a href="/security/">Your data</a></li><li><a href="/pricing/">How to buy</a></li><li><a href="/demo/">Live demo</a></li></ul></nav>
+        <nav aria-labelledby="foot-solutions"><h2 id="foot-solutions">Solutions</h2><ul><li><a href="/entra-id-attack-paths/">Entra ID attack paths</a></li><li><a href="/on-prem-attack-paths/" aria-current="page">Active Directory</a></li><li><a href="/conditional-access/">Conditional Access</a></li><li><a href="/secure-score/">Secure Score</a></li><li><a href="/cmmc-level-2-readiness/">CMMC readiness</a></li><li><a href="/ai-agent-attacks/">AI-agent attacks</a></li></ul></nav>
+        <nav aria-labelledby="foot-company"><h2 id="foot-company">Company</h2><ul><li><a href="/partners/">For MSPs</a></li><li><a href="/contact/">Contact</a></li><li><a href="mailto:drew@roadrunnersecure.com">Email us</a></li></ul></nav>
+      </div>
+      <div class="foot-end"><p>&copy; 2026 RoadRunner Strategies, LLC</p><p>Kestrel Marine Supply, the company in the demo, is fictional.</p></div>
+      <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
+    </div>
+  </footer>
+  <script src="/script.js?v=8a435d45dd" defer></script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What it checks in Entra, Defender, Intune and Azure</title>
+  <meta name="description" content="Every Microsoft source RoadRunner Secure reads, what it looks for, the permission it uses and the license you need for it.">
+  <meta property="og:site_name" content="RoadRunner Secure">
+  <meta property="og:title" content="What it checks in Entra, Defender, Intune and Azure">
+  <meta property="og:description" content="Every Microsoft source RoadRunner Secure reads, what it looks for, the permission it uses and the license you need for it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://roadrunner-strategies.github.io/microsoft-security/">
+  <meta property="og:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta name="twitter:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="theme-color" content="#070708"><meta name="color-scheme" content="only dark">
+  <link rel="icon" href="/assets/roadrunner-favicon.svg?v=rr-logo-20260802-1" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=rr-logo-20260802-1" sizes="32x32" type="image/png">
+  <link rel="alternate icon" href="/favicon.ico?v=rr-logo-20260802-1">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
+  <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+      <nav class="nav" aria-label="Main"><a href="/platform/">How it works</a><details class="drop"><summary aria-current="true">Solutions</summary><div class="drop-list"><a href="/microsoft-security/" aria-current="page">What it checks</a><a href="/entra-id-attack-paths/">Entra ID attack paths</a><a href="/conditional-access/">Conditional Access</a><a href="/on-prem-attack-paths/">Active Directory</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/">AI-agent attacks</a></div></details><a href="/security/">Your data</a><a href="/partners/">For MSPs</a><a href="/pricing/">How to buy</a><a href="/demo/">Live demo</a></nav>
+      <a class="btn btn-primary" href="/contact/">Book a walkthrough</a>
+      <details class="menu"><summary><span class="menu-open">Menu</span><span class="menu-shut">Close</span></summary><nav aria-label="Menu"><a href="/platform/">How it works</a><a href="/microsoft-security/" aria-current="page">What it checks</a><a href="/security/">Your data</a><a href="/pricing/">How to buy</a><a href="/entra-id-attack-paths/">Entra ID attack paths</a><a href="/on-prem-attack-paths/">Active Directory</a><a href="/conditional-access/">Conditional Access</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/">AI-agent attacks</a><a href="/partners/">For MSPs</a><p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a><a class="btn btn-line" href="/demo/">Open the live demo</a></p></nav></details>
+    </div>
+  </header>
+  <main id="main">
+<section class="sec scene scene-town scene-pin scene-opens" aria-labelledby="h1" data-scene="town" data-src="/assets/scenes/town.js?v=845db88680">
+  <div class="scene-track"><div class="scene-view">
+    <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">What it checks</h1><p>Your company is like a small town at night. Every door and window is somewhere an attacker could get&nbsp;in.</p><p class="actions"><a class="btn btn-primary" href="/demo/sources/">See the source list in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>It goes door to door</h2><p>38 places, from accounts to your own servers. It only reads, and changes nothing.</p></div><div class="d-beat" aria-hidden="true"><h2>Some were left open</h2><p>Every red light is a way in. In this example, one is an admin account without&nbsp;MFA.</p></div><div class="d-beat" aria-hidden="true"><h2>Someone tries the doors</h2><p>An attacker only needs one that’s&nbsp;open.</p></div><div class="d-beat" aria-hidden="true"><h2>That door closes</h2><p>Your team gets the steps to close it, and the next check looks&nbsp;again.</p></div></div></div></div>
+    <div class="scene-labels" aria-hidden="true"><p class="t-count"><b>0</b>of 38 checked</p><ul class="n-list t-list"><li>Accounts</li><li>Devices</li><li>Email and&nbsp;files</li><li>Azure</li><li>Incidents</li><li>Active Directory</li></ul></div>
+  </div></div>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
+      <li><span class="track-when">It goes door to door</span><div class="track-what">38 places, from accounts to your own servers. It only reads, and changes nothing.</div></li>
+      <li><span class="track-when">Some were left open</span><div class="track-what">In this example, one is an admin account without&nbsp;MFA.</div></li>
+      <li><span class="track-when">Someone tries the doors</span><div class="track-what">An attacker only needs one that’s&nbsp;open.</div></li>
+      <li><span class="track-when">That door closes</span><div class="track-what">Your team gets the steps to close it, and the next check looks&nbsp;again.</div></li>
+    </ol></div></div></div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>What each source needs</h2><p>If a license or a permission is missing, that source is marked as not read and the rest carry&nbsp;on.</p></div>
+    <table class="table table-wide">
+      <thead><tr><th scope="col">Source</th><th scope="col">Looks for</th><th scope="col">Permission</th><th scope="col">License</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Entra ID</th><td data-label="Looks for"><div>Who holds admin roles and for how long, MFA registration, <a href="/conditional-access/">Conditional Access</a> gaps, guests, groups that lead to privileged access, and app credentials</div></td><td data-label="Permission"><div><code>RoleManagement<wbr>.Read.Directory</code><br><code>Policy<wbr>.Read.All</code><br><code>Application<wbr>.Read.All</code><br><code>AuditLog<wbr>.Read.All</code></div></td><td data-label="License"><div>Any plan. Risky users and just-in-time roles need Entra ID&nbsp;P2.</div></td></tr>
+        <tr><th scope="row">Defender for Endpoint</th><td data-label="Looks for"><div>Known flaws on each device, and computers whose protection is missing or unhealthy</div></td><td data-label="Permission"><div><code>SecurityRecommendation<wbr>.Read.All</code><br><code>Machine<wbr>.Read.All</code></div></td><td data-label="License"><div>Defender for Endpoint</div></td></tr>
+        <tr><th scope="row">Intune</th><td data-label="Looks for"><div>Unmanaged and non-compliant devices, policies assigned to nobody, and phones without app protection</div></td><td data-label="Permission"><div><code>DeviceManagementManagedDevices<wbr>.Read.All</code><br><code>DeviceManagementConfiguration<wbr>.Read.All</code><br><code>DeviceManagementApps<wbr>.Read.All</code></div></td><td data-label="License"><div>Intune</div></td></tr>
+        <tr><th scope="row">Exchange and Teams</th><td data-label="Looks for"><div>Mail forwarded to outside addresses, DKIM, SPF and DMARC, Safe Links and Safe Attachments, and who outside can call or&nbsp;chat</div></td><td data-label="Permission"><div>A separate identity with a read-only Exchange role and Teams Reader. You can decline this&nbsp;one.</div></td><td data-label="License"><div>Safe Links and Safe Attachments need Defender for Office&nbsp;365</div></td></tr>
+        <tr><th scope="row">SharePoint and OneDrive</th><td data-label="Looks for"><div>Links that work without signing in, resharing by guests, and old sign-in methods</div></td><td data-label="Permission"><div><code>SharePointTenantSettings<wbr>.Read.All</code></div></td><td data-label="License"><div>Any plan with SharePoint</div></td></tr>
+        <tr><th scope="row">Defender XDR</th><td data-label="Looks for"><div>Open incidents and their age, detection rules that are switched off, and hunting results</div></td><td data-label="Permission"><div><code>SecurityIncident<wbr>.Read.All</code><br><code>CustomDetection<wbr>.Read.All</code><br><code>ThreatHunting<wbr>.Read.All</code></div></td><td data-label="License"><div>Defender XDR. With Business Premium, hunting needs an&nbsp;add-on.</div></td></tr>
+        <tr><th scope="row">Secure Score</th><td data-label="Looks for"><div>Microsoft’s own score, and the settings that would raise&nbsp;it</div></td><td data-label="Permission"><div><code>SecurityEvents<wbr>.Read.All</code></div></td><td data-label="License"><div>Any&nbsp;plan</div></td></tr>
+        <tr><th scope="row">Azure</th><td data-label="Looks for"><div>Defender for Cloud recommendations, role assignments, resources reachable from the internet, and&nbsp;cost</div></td><td data-label="Permission"><div>Reader, Security Reader and Cost Management Reader on the subscriptions you&nbsp;choose</div></td><td data-label="License"><div>Compliance standards need a paid Defender for Cloud&nbsp;plan</div></td></tr>
+        <tr><th scope="row">Sentinel</th><td data-label="Looks for"><div>Which logs arrive, which rules can’t fire, and read-only hunting queries</div></td><td data-label="Permission"><div>Log Analytics Data Reader on that workspace</div></td><td data-label="License"><div>Only if you use Sentinel</div></td></tr>
+        <tr><th scope="row">Threat intelligence</th><td data-label="Looks for"><div>CISA’s list of exploited flaws and government advisories, compared with what you&nbsp;run</div></td><td data-label="Permission"><div>None for CISA’s&nbsp;list</div></td><td data-label="License"><div>Defender Threat Intelligence adds Microsoft’s articles</div></td></tr>
+      </tbody>
+    </table>
+    <p class="after">A script reads Active Directory. <a href="/on-prem-attack-paths/">See how it&nbsp;works</a></p>
+  </div>
+</section>
+
+<section class="sec deep">
+  <div class="wrap">
+    <div class="story" data-story>
+    <div class="chapter"><div class="chapter-text">
+      <div class="beat" data-at="276,132,1128,51" data-phone="14,228,364,99" style="--hl:var(--green)"><h2>Every source, by name</h2><p>This example has Business Premium with the Entra ID P2 add-on, and <span class="k">all 38 sources were&nbsp;read</span>.</p></div>
+      <div class="beat" data-at="738,284,310,222" data-phone="10,522,372,120" style="--hl:var(--blue)"><p>Each one shows <span class="k">when it was last read and what it found</span>. If a license or a permission keeps one out of reach, it says which, and it never counts as a&nbsp;pass.</p></div>
+    </div><figure class="shot" data-name="Coverage">
+      <a href="/demo/sources/" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/coverage-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/coverage-v172e.webp" width="1440" height="900" alt="The Coverage page: all 38 sources collected, none incomplete and none unconnected, each with when it was last read and how many findings it has." loading="lazy" decoding="async"></picture></a>
+    </figure></div>
+    <div class="chapter"><div class="chapter-text">
+      <div class="beat" data-at="282,194,542,78" data-phone="28,330,342,118" style="--hl:var(--blue)"><h2>Microsoft 365 settings</h2><p>Mail, sign-in, Safe Links, Teams, SharePoint and OneDrive settings are each read and <span class="k">compared with the last&nbsp;run</span>.</p><p>Where Secure Score covers the same setting you see one item, not&nbsp;two.</p></div>
+      <div class="beat" data-at="284,770,720,102" data-phone="28,356,342,46" style="--hl:var(--amber)"><p>Where a setting changed, you see <span class="k">what it was before</span>. Here, a second mailbox has started forwarding mail outside the company.</p></div>
+    </div><figure class="shot" data-name="Microsoft 365 settings">
+      <a href="/demo/sources/?view=m365" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/m365-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/m365-v172e.webp" width="1440" height="900" alt="The Microsoft 365 settings page: five new findings, one changed and two no longer raised since the last run." loading="lazy" decoding="async"></picture></a>
+    </figure></div>
+    <div class="chapter"><div class="chapter-text">
+      <div class="beat" data-at="338,640,1010,254" data-phone="14,280,362,108" style="--hl:var(--red)"><h2>One account leads to another</h2><p>Roles, groups, app owners and guests add up to routes an attacker could follow. RoadRunner Secure finds <span class="k">the routes to your most powerful roles</span>.</p></div>
+      <div class="beat" data-at="276,290,1128,58" data-phone="10,572,372,126" style="--hl:var(--amber)"><p>Here, the shared admin account is <span class="k">one step from Global Administrator</span>.</p></div>
+      <div class="beat" style="--hl:var(--blue)"><p>Each route comes with the change that closes&nbsp;it.</p><p>All three screens are in the live demo. Select the picture to open&nbsp;one.</p></div>
+    </div><figure class="shot" data-name="Attack paths">
+      <a href="/demo/attack-paths/" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/attack-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/attack-v172e.webp" width="1440" height="900" alt="Attack paths: three routes to the most privileged roles, starting from the shared admin account, a former provider’s account and a guest, each with the change that closes it." loading="lazy" decoding="async"></picture></a>
+    </figure></div>
+  </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="open">
+      <h2>Devices nobody looks after</h2>
+      <div class="cols">
+        <p>RoadRunner Secure joins the device lists of Entra&nbsp;ID, Intune and Defender for Endpoint, and counts the devices that signed in during the last 90 days and which tools cover&nbsp;them.</p>
+        <p>Devices that sign in but are in neither Intune nor Defender are named, so someone can enroll them or switch them off. If either list wasn’t read, that figure isn’t given rather than guessed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wash">
+  <div class="wrap">
+    <div class="open">
+      <h2>Which log to add next</h2>
+      <div class="cols">
+        <p>Coverage maps what your logs let you see and detect against MITRE ATT&amp;CK, technique by technique, and marks the techniques already seen in your incidents.</p>
+        <p>It ranks the logs you don’t collect by what each would make visible, and those seen in your incidents count most. Logs your current plan can switch on come first. Logs that need a purchase or a Sentinel workspace are listed apart, each with its&nbsp;cost.</p>
+      </div>
+    </div>
+    <p class="after"><a href="/demo/sources/?view=attack">See the ATT&amp;CK map in the&nbsp;demo</a></p>
+  </div>
+</section>
+
+<section class="sec ask">
+  <div class="wrap">
+    <div><h2>Not sure about licenses?</h2><p>Tell us which Microsoft plans you have, and we’ll tell you what it can and can’t&nbsp;read.</p></div>
+    <p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a></p>
+  </div>
+</section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-about">
+          <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+          <p>Finds the ways into your Microsoft environment every morning, and shows your team how to close them.</p>
+          <a class="btn btn-line" href="/contact/">Book a walkthrough</a>
+        </div>
+        <nav aria-labelledby="foot-product"><h2 id="foot-product">Product</h2><ul><li><a href="/platform/">How it works</a></li><li><a href="/microsoft-security/" aria-current="page">What it checks</a></li><li><a href="/security/">Your data</a></li><li><a href="/pricing/">How to buy</a></li><li><a href="/demo/">Live demo</a></li></ul></nav>
+        <nav aria-labelledby="foot-solutions"><h2 id="foot-solutions">Solutions</h2><ul><li><a href="/entra-id-attack-paths/">Entra ID attack paths</a></li><li><a href="/on-prem-attack-paths/">Active Directory</a></li><li><a href="/conditional-access/">Conditional Access</a></li><li><a href="/secure-score/">Secure Score</a></li><li><a href="/cmmc-level-2-readiness/">CMMC readiness</a></li><li><a href="/ai-agent-attacks/">AI-agent attacks</a></li></ul></nav>
+        <nav aria-labelledby="foot-company"><h2 id="foot-company">Company</h2><ul><li><a href="/partners/">For MSPs</a></li><li><a href="/contact/">Contact</a></li><li><a href="mailto:drew@roadrunnersecure.com">Email us</a></li></ul></nav>
+      </div>
+      <div class="foot-end"><p>&copy; 2026 RoadRunner Strategies, LLC</p><p>Kestrel Marine Supply, the company in the demo, is fictional.</p></div>
+      <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
+    </div>
+  </footer>
+  <script src="/script.js?v=8a435d45dd" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+var e=e=>e.trim().toLowerCase();function t(t){return String(t??``).split(`,`).map(e).filter(Boolean)}function n(e){return String(e??``).split(/\s*;\s*|,\s+/).map(e=>e.trim()).filter(Boolean)}function r(t){return n(t).map(e)}function i(n,i,a=``){let o=e(String(n??``));return o?t(i).includes(o)||r(a).includes(o):!1}export{i,n,r,t};

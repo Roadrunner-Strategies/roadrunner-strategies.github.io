@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conditional Access Policy Assessment | RoadRunner Secure</title>
+  <meta name="description" content="Check Entra ID Conditional Access against a recommended set, and see what each report-only policy would block before you switch it on.">
+  <meta property="og:site_name" content="RoadRunner Secure">
+  <meta property="og:title" content="Conditional Access Policy Assessment | RoadRunner Secure">
+  <meta property="og:description" content="Check Entra ID Conditional Access against a recommended set, and see what each report-only policy would block before you switch it on.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://roadrunner-strategies.github.io/conditional-access/">
+  <meta property="og:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta name="twitter:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="theme-color" content="#070708"><meta name="color-scheme" content="only dark">
+  <link rel="icon" href="/assets/roadrunner-favicon.svg?v=rr-logo-20260802-1" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=rr-logo-20260802-1" sizes="32x32" type="image/png">
+  <link rel="alternate icon" href="/favicon.ico?v=rr-logo-20260802-1">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
+  <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+      <nav class="nav" aria-label="Main"><a href="/platform/">How it works</a><details class="drop"><summary aria-current="true">Solutions</summary><div class="drop-list"><a href="/microsoft-security/">What it checks</a><a href="/entra-id-attack-paths/">Entra ID attack paths</a><a href="/conditional-access/" aria-current="page">Conditional Access</a><a href="/on-prem-attack-paths/">Active Directory</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/">AI-agent attacks</a></div></details><a href="/security/">Your data</a><a href="/partners/">For MSPs</a><a href="/pricing/">How to buy</a><a href="/demo/">Live demo</a></nav>
+      <a class="btn btn-primary" href="/contact/">Book a walkthrough</a>
+      <details class="menu"><summary><span class="menu-open">Menu</span><span class="menu-shut">Close</span></summary><nav aria-label="Menu"><a href="/platform/">How it works</a><a href="/microsoft-security/">What it checks</a><a href="/security/">Your data</a><a href="/pricing/">How to buy</a><a href="/entra-id-attack-paths/">Entra ID attack paths</a><a href="/on-prem-attack-paths/">Active Directory</a><a href="/conditional-access/" aria-current="page">Conditional Access</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/">AI-agent attacks</a><a href="/partners/">For MSPs</a><p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a><a class="btn btn-line" href="/demo/">Open the live demo</a></p></nav></details>
+    </div>
+  </header>
+  <main id="main">
+<section class="sec scene scene-gate scene-pin scene-opens" aria-labelledby="h1" data-scene="gate" data-src="/assets/scenes/gate.js?v=8f405b7e05">
+  <div class="scene-track"><div class="scene-view">
+    <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">Conditional Access</h1><p>RoadRunner Secure shows who a policy would stop, before your team switches it&nbsp;on.</p><p class="actions"><a class="btn btn-primary" href="/demo/compliance/?view=conditional-access">See it in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>This policy only reports</h2><p>It notes who it would stop, and stops no one. In this example, three policies are like&nbsp;that.</p></div><div class="d-beat" aria-hidden="true"><h2>See who it would stop</h2><p>Switched on today, it would also stop your office copier and dispatch PC.<span class="g-count"><span><b>60</b>sign-ins would be stopped</span><span><b>0</b>stopped</span></span></p></div><div class="d-beat" aria-hidden="true"><h2>Your team sorts those out</h2><p>The copier gets a mail relay and the dispatch PC gets Outlook. The policy is ready when:<span class="g-list"><span>It has seen 30 sign-ins or more</span><span>It would block 1% or fewer</span><span>It would block no top administrator</span></span></p></div><div class="d-beat" aria-hidden="true"><h2>Your team lowers the gate</h2><p>With the emergency-access accounts left out, they switch it on. Microsoft stops the next&nbsp;try.</p></div></div></div></div>
+    <div class="scene-labels" aria-hidden="true"></div>
+  </div></div>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
+      <li><span class="track-when">Three only report</span><div class="track-what">A report-only policy notes who it would stop, and stops no one. In this example, three policies are like&nbsp;that.</div></li>
+      <li><span class="track-when">See who it would stop</span><div class="track-what">Switched on today, one of them would block 60 sign-ins. Some are your own: the office copier and the dispatch PC.</div></li>
+      <li><span class="track-when">Your team sorts those out</span><div class="track-what">The copier gets a mail relay and the dispatch PC gets Outlook. The policy is ready when it has seen at least 30 sign-ins, would block 1% or fewer, and would block none of your top administrators.</div></li>
+      <li><span class="track-when">Your team switches it on</span><div class="track-what">They leave out the emergency-access accounts and tell the help desk that day. From then on, Microsoft stops what the policy&nbsp;covers.</div></li>
+    </ol></div></div></div>
+</section>
+<section class="sec deep">
+  <div class="wrap">
+    <div class="head"><h2>Before you switch it on</h2><p>In this example, three policies are still in report-only.</p></div>
+    <div class="story" data-story>
+    <div class="chapter"><div class="chapter-text">
+      <div class="beat" data-at="276,181,1128,50" data-phone="14,172,362,110" style="--hl:var(--amber)"><h3>Where you stand</h3><p>Of the policies it recommends, <span class="k">11 are missing</span> and 3 are only reporting. A report-only policy logs what it would do and protects nothing.</p></div>
+      <div class="beat" data-at="1200,386,203,230" data-phone="14,528,362,134" style="--hl:var(--red)"><h3>What switching on would do</h3><p>Two of them <span class="k">would block 60 and 53 sign-ins</span> if they were switched on today. The item names the people and apps they would stop, so your team can sort those out&nbsp;first.</p></div>
+      <div class="beat" style="--hl:var(--green)"><h3>When it’s ready</h3><p>A policy is ready when it has seen at least 30 sign-ins, would block 1% or fewer, and would block none of your top administrators.</p><p>Then the steps are short: leave out the emergency-access accounts, switch it on, and tell the help desk that&nbsp;day.</p></div>
+    </div><figure class="shot" data-name="Conditional Access">
+      <a href="/demo/compliance/?view=conditional-access" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/ca-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/ca-v172e.webp" width="1440" height="900" alt="The Conditional Access page, showing the three report-only policies. Block legacy authentication would block 60 sign-ins today, a device policy for administrators would block 53, and Block device code flow has too few sign-ins to judge." loading="lazy" decoding="async"></picture></a>
+    </figure></div>
+  </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>What it looks for</h2></div>
+    <table class="table table-pair">
+      <thead><tr><th scope="col">Check</th><th scope="col">What it looks for</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">The recommended set</th><td>Each recommended policy is enforced, enforced with exceptions, report-only, missing, or needs a license you don’t have. They’re grouped the way Microsoft groups its templates.</td></tr>
+        <tr><th scope="row">Gaps in what you have</th><td>Exclusion groups to review, MFA skipped at trusted locations, weaker options accepted for admins, a legacy sign-in block that covers only half, and policies that are off or duplicated</td></tr>
+        <tr><th scope="row">Strong sign-in</th><td>Phishing-resistant MFA for admins and for everyone, passkeys, text and phone-call codes still allowed, and protection when someone registers an MFA&nbsp;method</td></tr>
+        <tr><th scope="row">Devices and locations</th><td>App protection on phones, browser sessions on devices you don’t manage, device code flow, and sign-ins from outside your approved countries</td></tr>
+        <tr><th scope="row">Blocking too much</th><td>A policy that’s on and fails 10% or more of the sign-ins it applies to, or stops 5% or more of the people who signed&nbsp;in</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec wash">
+  <div class="wrap">
+    <div class="open">
+      <h2>When a policy blocks too much</h2>
+      <div class="cols">
+        <p>The item says how many sign-ins failed and who was stopped. If people who should get in are being blocked, the advice is to put the policy back in report-only while you find the cause. Never delete&nbsp;it.</p>
+        <p>The next read checks again. The item leaves the list when the policy blocks less than those&nbsp;limits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>Short answers</h2></div>
+    <dl class="faq"><div><dt>Does it change our policies?</dt><dd>No. It reads them with Policy.Read.All and reads sign-ins with AuditLog.Read.All. Your team makes every&nbsp;change.</dd></div><div><dt>Which license do we need?</dt><dd>Entra ID P1, which comes with Business Premium and E3. Policies for risky sign-ins and risky users need Entra ID P2, and without it they show as needing a license.</dd></div><div><dt>Is every sign-in checked?</dt><dd>No. It reads a sample of up to 1,000 recent sign-ins and says how many each verdict rests on. A policy that saw fewer than 30 is marked too few to&nbsp;judge.</dd></div><div><dt>What about security defaults?</dt><dd>Nothing they do is wrong, but they can’t require phishing-resistant MFA, a managed device or a location. If your license includes Conditional Access, moving to it is an item on the list, with the steps to switch over in one sitting.</dd></div></dl>
+  </div>
+</section>
+
+<section class="sec ask">
+  <div class="wrap">
+    <div><h2>Check your policies</h2><p>The demo shows every policy, and what it would block. A walkthrough takes 30 minutes.</p></div>
+    <p class="actions"><a class="btn btn-primary" href="/demo/compliance/?view=conditional-access">See it in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p>
+  </div>
+</section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-about">
+          <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+          <p>Finds the ways into your Microsoft environment every morning, and shows your team how to close them.</p>
+          <a class="btn btn-line" href="/contact/">Book a walkthrough</a>
+        </div>
+        <nav aria-labelledby="foot-product"><h2 id="foot-product">Product</h2><ul><li><a href="/platform/">How it works</a></li><li><a href="/microsoft-security/">What it checks</a></li><li><a href="/security/">Your data</a></li><li><a href="/pricing/">How to buy</a></li><li><a href="/demo/">Live demo</a></li></ul></nav>
+        <nav aria-labelledby="foot-solutions"><h2 id="foot-solutions">Solutions</h2><ul><li><a href="/entra-id-attack-paths/">Entra ID attack paths</a></li><li><a href="/on-prem-attack-paths/">Active Directory</a></li><li><a href="/conditional-access/" aria-current="page">Conditional Access</a></li><li><a href="/secure-score/">Secure Score</a></li><li><a href="/cmmc-level-2-readiness/">CMMC readiness</a></li><li><a href="/ai-agent-attacks/">AI-agent attacks</a></li></ul></nav>
+        <nav aria-labelledby="foot-company"><h2 id="foot-company">Company</h2><ul><li><a href="/partners/">For MSPs</a></li><li><a href="/contact/">Contact</a></li><li><a href="mailto:drew@roadrunnersecure.com">Email us</a></li></ul></nav>
+      </div>
+      <div class="foot-end"><p>&copy; 2026 RoadRunner Strategies, LLC</p><p>Kestrel Marine Supply, the company in the demo, is fictional.</p></div>
+      <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
+    </div>
+  </footer>
+  <script src="/script.js?v=8a435d45dd" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+import{r as e}from"./http-UG9ckEoR.js";import{D as t,O as n,x as r}from"./index-D1xvIwH_.js";var i=e=>{try{return r(e).findings}catch{return[]}},a=r=>r.method===`GET`?r.pathname===`/api/onprem`?e({...n(i(r.customer)),provenance:`synthetic-demo`}):r.pathname===`/api/onprem/compare`?e({...t(i(r.customer)),provenance:`synthetic-demo`}):null:null;export{a as handle};

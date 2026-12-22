@@ -1,0 +1,1 @@
+import{r as e}from"./http-UG9ckEoR.js";import{L as t}from"./index-D1xvIwH_.js";import{r as n}from"./soc-recipes-BSBTPnpZ.js";var r=r=>r.method===`GET`?r.pathname===`/api/soc/overview`?e(t()):r.pathname===`/api/soc/recipes`?e({...n,provenance:`synthetic-demo`}):null:null;export{r as handle};

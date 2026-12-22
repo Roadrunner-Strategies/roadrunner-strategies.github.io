@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ARTEX and AI-agent attack defense | RoadRunner Secure</title>
+  <meta name="description" content="241 measures from Microsoft’s guidance on ARTEX and AI-agent attacks, set against your Entra ID, Defender and Azure. 111 are read every night.">
+  <meta property="og:site_name" content="RoadRunner Secure">
+  <meta property="og:title" content="ARTEX and AI-agent attack defense | RoadRunner Secure">
+  <meta property="og:description" content="241 measures from Microsoft’s guidance on ARTEX and AI-agent attacks, set against your Entra ID, Defender and Azure. 111 are read every night.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://roadrunner-strategies.github.io/ai-agent-attacks/">
+  <meta property="og:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://roadrunner-strategies.github.io/assets/og/roadrunner-share.jpg?v=rr-share-20261222-2">
+  <meta name="twitter:image:alt" content="Microsoft Security Assessment, RoadRunner Secure, beside a roadrunner’s head">
+  <meta name="theme-color" content="#070708"><meta name="color-scheme" content="only dark">
+  <link rel="icon" href="/assets/roadrunner-favicon.svg?v=rr-logo-20260802-1" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png?v=rr-logo-20260802-1" sizes="32x32" type="image/png">
+  <link rel="alternate icon" href="/favicon.ico?v=rr-logo-20260802-1">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
+  <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+      <nav class="nav" aria-label="Main"><a href="/platform/">How it works</a><details class="drop"><summary aria-current="true">Solutions</summary><div class="drop-list"><a href="/microsoft-security/">What it checks</a><a href="/entra-id-attack-paths/">Entra ID attack paths</a><a href="/conditional-access/">Conditional Access</a><a href="/on-prem-attack-paths/">Active Directory</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/" aria-current="page">AI-agent attacks</a></div></details><a href="/security/">Your data</a><a href="/partners/">For MSPs</a><a href="/pricing/">How to buy</a><a href="/demo/">Live demo</a></nav>
+      <a class="btn btn-primary" href="/contact/">Book a walkthrough</a>
+      <details class="menu"><summary><span class="menu-open">Menu</span><span class="menu-shut">Close</span></summary><nav aria-label="Menu"><a href="/platform/">How it works</a><a href="/microsoft-security/">What it checks</a><a href="/security/">Your data</a><a href="/pricing/">How to buy</a><a href="/entra-id-attack-paths/">Entra ID attack paths</a><a href="/on-prem-attack-paths/">Active Directory</a><a href="/conditional-access/">Conditional Access</a><a href="/secure-score/">Secure Score</a><a href="/cmmc-level-2-readiness/">CMMC readiness</a><a href="/ai-agent-attacks/" aria-current="page">AI-agent attacks</a><a href="/partners/">For MSPs</a><p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a><a class="btn btn-line" href="/demo/">Open the live demo</a></p></nav></details>
+    </div>
+  </header>
+  <main id="main">
+<section class="sec scene scene-embers scene-pin scene-opens" aria-labelledby="h1" data-scene="embers" data-src="/assets/scenes/embers.js?v=e41df81f3e">
+  <div class="scene-track"><div class="scene-view">
+    <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">ARTEX and AI-agent attacks</h1><p>Microsoft has published guidance on attacks that AI agents carry out with little human&nbsp;help.</p><p class="actions"><a class="btn btn-primary" href="/demo/soc/?view=intel&amp;intel=proactive">See the measures in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>Hundreds of tries at once</h2><p>Every ember is one try at getting in. AI agents need little human help to make many at&nbsp;once.</p></div><div class="d-beat" aria-hidden="true"><h2>Dry brush catches</h2><p>Each patch of dry brush is a measure with open findings. In this example, 25 of 237 have&nbsp;them.</p></div><div class="d-beat" aria-hidden="true"><h2>Your team clears it</h2><p>The wind drops, and they go patch by patch. Each measure links to Microsoft’s own&nbsp;text.</p></div><div class="d-beat" aria-hidden="true"><h2>The next gust is just as big</h2><p>Where the brush was cleared, the embers go out. The next nightly read looks&nbsp;again.</p></div></div></div></div>
+    <div class="scene-labels" aria-hidden="true"><p class="m-count"><b>0</b><span>of 25 have&nbsp;caught</span></p></div>
+  </div></div>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
+      <li><span class="track-when">Hundreds of tries at once</span><div class="track-what">AI agents need little human help, so they can try many ways in at the same&nbsp;time.</div></li>
+      <li><span class="track-when">Some find a way in</span><div class="track-what">In this example, 25 of 237 measures have open findings.</div></li>
+      <li><span class="track-when">Your team closes them</span><div class="track-what">One by one. Each measure links to Microsoft’s own&nbsp;text.</div></li>
+      <li><span class="track-when">The next try is just as big</span><div class="track-what">It finds those places closed. The next nightly read looks&nbsp;again.</div></li>
+    </ol></div></div></div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>What each measure shows</h2><p>RoadRunner Secure turns Microsoft’s guidance into 241 measures and sets each one against your own environment.</p></div>
+    <figure class="measures" data-seq>
+      <div class="m-grid" role="img" aria-label="237 squares, one for each measure: 39 with no open finding, 25 with findings open, 35 with rows to review, 126 for a manual check and 12 not read."><i class="m-green" style="--i:0"></i><i class="m-green" style="--i:1"></i><i class="m-green" style="--i:2"></i><i class="m-green" style="--i:3"></i><i class="m-green" style="--i:4"></i><i class="m-green" style="--i:5"></i><i class="m-green" style="--i:6"></i><i class="m-green" style="--i:7"></i><i class="m-green" style="--i:8"></i><i class="m-green" style="--i:9"></i><i class="m-green" style="--i:10"></i><i class="m-green" style="--i:11"></i><i class="m-green" style="--i:12"></i><i class="m-green" style="--i:13"></i><i class="m-green" style="--i:14"></i><i class="m-green" style="--i:15"></i><i class="m-green" style="--i:16"></i><i class="m-green" style="--i:17"></i><i class="m-green" style="--i:18"></i><i class="m-green" style="--i:19"></i><i class="m-green" style="--i:20"></i><i class="m-green" style="--i:21"></i><i class="m-green" style="--i:22"></i><i class="m-green" style="--i:23"></i><i class="m-green" style="--i:24"></i><i class="m-green" style="--i:25"></i><i class="m-green" style="--i:26"></i><i class="m-green" style="--i:27"></i><i class="m-green" style="--i:28"></i><i class="m-green" style="--i:29"></i><i class="m-green" style="--i:30"></i><i class="m-green" style="--i:31"></i><i class="m-green" style="--i:32"></i><i class="m-green" style="--i:33"></i><i class="m-green" style="--i:34"></i><i class="m-green" style="--i:35"></i><i class="m-green" style="--i:36"></i><i class="m-green" style="--i:37"></i><i class="m-green" style="--i:38"></i><i class="m-red" style="--i:39"></i><i class="m-red" style="--i:40"></i><i class="m-red" style="--i:41"></i><i class="m-red" style="--i:42"></i><i class="m-red" style="--i:43"></i><i class="m-red" style="--i:44"></i><i class="m-red" style="--i:45"></i><i class="m-red" style="--i:46"></i><i class="m-red" style="--i:47"></i><i class="m-red" style="--i:48"></i><i class="m-red" style="--i:49"></i><i class="m-red" style="--i:50"></i><i class="m-red" style="--i:51"></i><i class="m-red" style="--i:52"></i><i class="m-red" style="--i:53"></i><i class="m-red" style="--i:54"></i><i class="m-red" style="--i:55"></i><i class="m-red" style="--i:56"></i><i class="m-red" style="--i:57"></i><i class="m-red" style="--i:58"></i><i class="m-red" style="--i:59"></i><i class="m-red" style="--i:60"></i><i class="m-red" style="--i:61"></i><i class="m-red" style="--i:62"></i><i class="m-red" style="--i:63"></i><i class="m-amber" style="--i:64"></i><i class="m-amber" style="--i:65"></i><i class="m-amber" style="--i:66"></i><i class="m-amber" style="--i:67"></i><i class="m-amber" style="--i:68"></i><i class="m-amber" style="--i:69"></i><i class="m-amber" style="--i:70"></i><i class="m-amber" style="--i:71"></i><i class="m-amber" style="--i:72"></i><i class="m-amber" style="--i:73"></i><i class="m-amber" style="--i:74"></i><i class="m-amber" style="--i:75"></i><i class="m-amber" style="--i:76"></i><i class="m-amber" style="--i:77"></i><i class="m-amber" style="--i:78"></i><i class="m-amber" style="--i:79"></i><i class="m-amber" style="--i:80"></i><i class="m-amber" style="--i:81"></i><i class="m-amber" style="--i:82"></i><i class="m-amber" style="--i:83"></i><i class="m-amber" style="--i:84"></i><i class="m-amber" style="--i:85"></i><i class="m-amber" style="--i:86"></i><i class="m-amber" style="--i:87"></i><i class="m-amber" style="--i:88"></i><i class="m-amber" style="--i:89"></i><i class="m-amber" style="--i:90"></i><i class="m-amber" style="--i:91"></i><i class="m-amber" style="--i:92"></i><i class="m-amber" style="--i:93"></i><i class="m-amber" style="--i:94"></i><i class="m-amber" style="--i:95"></i><i class="m-amber" style="--i:96"></i><i class="m-amber" style="--i:97"></i><i class="m-amber" style="--i:98"></i><i class="m-blue" style="--i:99"></i><i class="m-blue" style="--i:100"></i><i class="m-blue" style="--i:101"></i><i class="m-blue" style="--i:102"></i><i class="m-blue" style="--i:103"></i><i class="m-blue" style="--i:104"></i><i class="m-blue" style="--i:105"></i><i class="m-blue" style="--i:106"></i><i class="m-blue" style="--i:107"></i><i class="m-blue" style="--i:108"></i><i class="m-blue" style="--i:109"></i><i class="m-blue" style="--i:110"></i><i class="m-blue" style="--i:111"></i><i class="m-blue" style="--i:112"></i><i class="m-blue" style="--i:113"></i><i class="m-blue" style="--i:114"></i><i class="m-blue" style="--i:115"></i><i class="m-blue" style="--i:116"></i><i class="m-blue" style="--i:117"></i><i class="m-blue" style="--i:118"></i><i class="m-blue" style="--i:119"></i><i class="m-blue" style="--i:120"></i><i class="m-blue" style="--i:121"></i><i class="m-blue" style="--i:122"></i><i class="m-blue" style="--i:123"></i><i class="m-blue" style="--i:124"></i><i class="m-blue" style="--i:125"></i><i class="m-blue" style="--i:126"></i><i class="m-blue" style="--i:127"></i><i class="m-blue" style="--i:128"></i><i class="m-blue" style="--i:129"></i><i class="m-blue" style="--i:130"></i><i class="m-blue" style="--i:131"></i><i class="m-blue" style="--i:132"></i><i class="m-blue" style="--i:133"></i><i class="m-blue" style="--i:134"></i><i class="m-blue" style="--i:135"></i><i class="m-blue" style="--i:136"></i><i class="m-blue" style="--i:137"></i><i class="m-blue" style="--i:138"></i><i class="m-blue" style="--i:139"></i><i class="m-blue" style="--i:140"></i><i class="m-blue" style="--i:141"></i><i class="m-blue" style="--i:142"></i><i class="m-blue" style="--i:143"></i><i class="m-blue" style="--i:144"></i><i class="m-blue" style="--i:145"></i><i class="m-blue" style="--i:146"></i><i class="m-blue" style="--i:147"></i><i class="m-blue" style="--i:148"></i><i class="m-blue" style="--i:149"></i><i class="m-blue" style="--i:150"></i><i class="m-blue" style="--i:151"></i><i class="m-blue" style="--i:152"></i><i class="m-blue" style="--i:153"></i><i class="m-blue" style="--i:154"></i><i class="m-blue" style="--i:155"></i><i class="m-blue" style="--i:156"></i><i class="m-blue" style="--i:157"></i><i class="m-blue" style="--i:158"></i><i class="m-blue" style="--i:159"></i><i class="m-blue" style="--i:160"></i><i class="m-blue" style="--i:161"></i><i class="m-blue" style="--i:162"></i><i class="m-blue" style="--i:163"></i><i class="m-blue" style="--i:164"></i><i class="m-blue" style="--i:165"></i><i class="m-blue" style="--i:166"></i><i class="m-blue" style="--i:167"></i><i class="m-blue" style="--i:168"></i><i class="m-blue" style="--i:169"></i><i class="m-blue" style="--i:170"></i><i class="m-blue" style="--i:171"></i><i class="m-blue" style="--i:172"></i><i class="m-blue" style="--i:173"></i><i class="m-blue" style="--i:174"></i><i class="m-blue" style="--i:175"></i><i class="m-blue" style="--i:176"></i><i class="m-blue" style="--i:177"></i><i class="m-blue" style="--i:178"></i><i class="m-blue" style="--i:179"></i><i class="m-blue" style="--i:180"></i><i class="m-blue" style="--i:181"></i><i class="m-blue" style="--i:182"></i><i class="m-blue" style="--i:183"></i><i class="m-blue" style="--i:184"></i><i class="m-blue" style="--i:185"></i><i class="m-blue" style="--i:186"></i><i class="m-blue" style="--i:187"></i><i class="m-blue" style="--i:188"></i><i class="m-blue" style="--i:189"></i><i class="m-blue" style="--i:190"></i><i class="m-blue" style="--i:191"></i><i class="m-blue" style="--i:192"></i><i class="m-blue" style="--i:193"></i><i class="m-blue" style="--i:194"></i><i class="m-blue" style="--i:195"></i><i class="m-blue" style="--i:196"></i><i class="m-blue" style="--i:197"></i><i class="m-blue" style="--i:198"></i><i class="m-blue" style="--i:199"></i><i class="m-blue" style="--i:200"></i><i class="m-blue" style="--i:201"></i><i class="m-blue" style="--i:202"></i><i class="m-blue" style="--i:203"></i><i class="m-blue" style="--i:204"></i><i class="m-blue" style="--i:205"></i><i class="m-blue" style="--i:206"></i><i class="m-blue" style="--i:207"></i><i class="m-blue" style="--i:208"></i><i class="m-blue" style="--i:209"></i><i class="m-blue" style="--i:210"></i><i class="m-blue" style="--i:211"></i><i class="m-blue" style="--i:212"></i><i class="m-blue" style="--i:213"></i><i class="m-blue" style="--i:214"></i><i class="m-blue" style="--i:215"></i><i class="m-blue" style="--i:216"></i><i class="m-blue" style="--i:217"></i><i class="m-blue" style="--i:218"></i><i class="m-blue" style="--i:219"></i><i class="m-blue" style="--i:220"></i><i class="m-blue" style="--i:221"></i><i class="m-blue" style="--i:222"></i><i class="m-blue" style="--i:223"></i><i class="m-blue" style="--i:224"></i><i class="m-none" style="--i:225"></i><i class="m-none" style="--i:226"></i><i class="m-none" style="--i:227"></i><i class="m-none" style="--i:228"></i><i class="m-none" style="--i:229"></i><i class="m-none" style="--i:230"></i><i class="m-none" style="--i:231"></i><i class="m-none" style="--i:232"></i><i class="m-none" style="--i:233"></i><i class="m-none" style="--i:234"></i><i class="m-none" style="--i:235"></i><i class="m-none" style="--i:236"></i></div>
+      <ul class="m-key"><li class="m-green" style="--i:0"><b>39</b><span><strong>No open finding</strong> The read found nothing to&nbsp;fix.</span></li><li class="m-red" style="--i:39"><b>25</b><span><strong>Findings open</strong> The read found open findings for this measure.</span></li><li class="m-amber" style="--i:64"><b>35</b><span><strong>Rows to review</strong> The read returned rows for a person to look&nbsp;at.</span></li><li class="m-blue" style="--i:99"><b>126</b><span><strong>Manual check</strong> No data source can settle it, so a person&nbsp;checks.</span></li><li class="m-none" style="--i:225"><b>12</b><span><strong>Not read</strong> The source couldn’t be read. It never counts as a&nbsp;pass.</span></li></ul>
+      <figcaption>In this example, 39 of 237 are in place. The other four of the 241 are general advice. <a href="/demo/soc/?view=intel&amp;intel=proactive">Open this screen in the live&nbsp;demo</a></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sec wash">
+  <div class="wrap">
+    <div class="head"><h2>How the 241 are checked</h2><p>Each measure answers a control in Microsoft’s guidance and links to Microsoft’s own&nbsp;text.</p></div>
+    <table class="table table-pair">
+      <thead><tr><th scope="col">Kind</th><th scope="col">What happens</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Read every night</th><td>32 measures. A nightly read settles each&nbsp;one.</td></tr>
+        <tr><th scope="row">Read, then confirmed</th><td>79 measures. The nightly read finds what to look at, and a person confirms what it&nbsp;means.</td></tr>
+        <tr><th scope="row">Checked by a person</th><td>126 measures that no data source can settle, such as whether Defender’s automatic attack disruption is&nbsp;on.</td></tr>
+        <tr><th scope="row">General advice</th><td>4 pieces of advice, which aren’t counted.</td></tr>
+      </tbody>
+    </table>
+    <p class="after">Every night, 119 queries run in your own subscription: 54 against your Log Analytics or Sentinel workspace, 14 in Defender advanced hunting and 51 in Azure Resource Graph.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>Microsoft’s six targets</h2><p>The guidance names six headline targets. Each one is a measure on this&nbsp;page.</p></div>
+    <table class="table table-pair">
+      <thead><tr><th scope="col">Target</th><th scope="col">What Microsoft asks for</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Global Administrators</th><td>Fewer than five, two of them emergency access accounts</td></tr>
+        <tr><th scope="row">Known-exploited flaws</th><td>None on systems reachable from the internet, patched the same&nbsp;day</td></tr>
+        <tr><th scope="row">Web application firewall</th><td>Every public site behind one that blocks, with no way around&nbsp;it</td></tr>
+        <tr><th scope="row">Management ports</th><td>None open to the internet</td></tr>
+        <tr><th scope="row">Exposed system owners</th><td>Every internet-facing system has a named owner and a recorded software version</td></tr>
+        <tr><th scope="row">Central logging</th><td>Every required log arrives and is kept for 90 days or&nbsp;more</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec wash">
+  <div class="wrap">
+    <div class="head"><h2>Five areas</h2></div>
+    <table class="table table-pair">
+      <thead><tr><th scope="col">Area</th><th scope="col">What the measures aim for</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Readiness and logs</th><td>When something happens, the logs, the people and the approved actions are already in&nbsp;place.</td></tr>
+        <tr><th scope="row">High-privilege accounts</th><td>Very few administrators, each on a dedicated cloud-only account with phishing-resistant sign-in and roles that are activated only when&nbsp;needed.</td></tr>
+        <tr><th scope="row">Identity stores</th><td>The places that hold secrets and the systems that issue identities are locked down and watched.</td></tr>
+        <tr><th scope="row">App identities</th><td>Every app and agent identity has known permissions, named owners and no long-lived secret.</td></tr>
+        <tr><th scope="row">Internet-facing apps</th><td>Everything exposed to the internet is known, patched, behind a firewall that can’t be bypassed, and watched.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="head"><h2>Short answers</h2></div>
+    <dl class="faq"><div><dt>Is this a Microsoft product?</dt><dd>No. It’s an independent product, built on Microsoft’s own security data and guidance.</dd></div><div><dt>Do we need Defender XDR?</dt><dd>No. It reads what you have. A measure whose source you don’t have shows as not&nbsp;read.</dd></div><div><dt>Can we sign off on checks?</dt><dd>Not in the app yet. You can export them to a spreadsheet with columns for an owner and a&nbsp;date.</dd></div></dl>
+  </div>
+</section>
+
+<section class="sec ask">
+  <div class="wrap">
+    <div><h2>See the measures</h2><p>The demo shows all 241, one by one. A walkthrough takes 30 minutes.</p></div>
+    <p class="actions"><a class="btn btn-primary" href="/demo/soc/?view=intel&amp;intel=proactive">See the measures in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p>
+  </div>
+</section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-about">
+          <a class="brand" href="/" aria-label="RoadRunner Secure home"><img src="/assets/roadrunner-mark.svg?v=rr-mobile-header-20260803-1" alt="" width="40" height="29"><span>RoadRunner Secure</span></a>
+          <p>Finds the ways into your Microsoft environment every morning, and shows your team how to close them.</p>
+          <a class="btn btn-line" href="/contact/">Book a walkthrough</a>
+        </div>
+        <nav aria-labelledby="foot-product"><h2 id="foot-product">Product</h2><ul><li><a href="/platform/">How it works</a></li><li><a href="/microsoft-security/">What it checks</a></li><li><a href="/security/">Your data</a></li><li><a href="/pricing/">How to buy</a></li><li><a href="/demo/">Live demo</a></li></ul></nav>
+        <nav aria-labelledby="foot-solutions"><h2 id="foot-solutions">Solutions</h2><ul><li><a href="/entra-id-attack-paths/">Entra ID attack paths</a></li><li><a href="/on-prem-attack-paths/">Active Directory</a></li><li><a href="/conditional-access/">Conditional Access</a></li><li><a href="/secure-score/">Secure Score</a></li><li><a href="/cmmc-level-2-readiness/">CMMC readiness</a></li><li><a href="/ai-agent-attacks/" aria-current="page">AI-agent attacks</a></li></ul></nav>
+        <nav aria-labelledby="foot-company"><h2 id="foot-company">Company</h2><ul><li><a href="/partners/">For MSPs</a></li><li><a href="/contact/">Contact</a></li><li><a href="mailto:drew@roadrunnersecure.com">Email us</a></li></ul></nav>
+      </div>
+      <div class="foot-end"><p>&copy; 2026 RoadRunner Strategies, LLC</p><p>Kestrel Marine Supply, the company in the demo, is fictional.</p></div>
+      <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
+    </div>
+  </footer>
+  <script src="/script.js?v=8a435d45dd" defer></script>
+</body>
+</html>
