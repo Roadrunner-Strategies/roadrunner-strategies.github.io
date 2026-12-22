@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
   <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+  <link rel="stylesheet" href="/styles.css?v=f5f8c2dc06">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -44,52 +44,50 @@
     <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">What it checks</h1><p>Your company is like a small town at night. Every door and window is somewhere an attacker could get&nbsp;in.</p><p class="actions"><a class="btn btn-primary" href="/demo/sources/">See the source list in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>It goes door to door</h2><p>38 places, from accounts to your own servers. It only reads, and changes nothing.</p></div><div class="d-beat" aria-hidden="true"><h2>Some were left open</h2><p>Every red light is a way in. In this example, one is an admin account without&nbsp;MFA.</p></div><div class="d-beat" aria-hidden="true"><h2>Someone tries the doors</h2><p>An attacker only needs one that’s&nbsp;open.</p></div><div class="d-beat" aria-hidden="true"><h2>That door closes</h2><p>Your team gets the steps to close it, and the next check looks&nbsp;again.</p></div></div></div></div>
     <div class="scene-labels" aria-hidden="true"><p class="t-count"><b>0</b>of 38 checked</p><ul class="n-list t-list"><li>Accounts</li><li>Devices</li><li>Email and&nbsp;files</li><li>Azure</li><li>Incidents</li><li>Active Directory</li></ul></div>
   </div></div>
-  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
-      <li><span class="track-when">It goes door to door</span><div class="track-what">38 places, from accounts to your own servers. It only reads, and changes nothing.</div></li>
-      <li><span class="track-when">Some were left open</span><div class="track-what">In this example, one is an admin account without&nbsp;MFA.</div></li>
-      <li><span class="track-when">Someone tries the doors</span><div class="track-what">An attacker only needs one that’s&nbsp;open.</div></li>
-      <li><span class="track-when">That door closes</span><div class="track-what">Your team gets the steps to close it, and the next check looks&nbsp;again.</div></li>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-seq style="--n:4"><ol>
+      <li style="--d:0"><span class="track-when">It goes door to door</span><div class="track-what">38 places, from accounts to your own servers. It only reads, and changes nothing.</div></li>
+      <li style="--d:1"><span class="track-when">Some were left open</span><div class="track-what">In this example, one is an admin account without&nbsp;MFA.</div></li>
+      <li style="--d:2"><span class="track-when">Someone tries the doors</span><div class="track-what">An attacker only needs one that’s&nbsp;open.</div></li>
+      <li style="--d:3"><span class="track-when">That door closes</span><div class="track-what">Your team gets the steps to close it, and the next check looks&nbsp;again.</div></li>
     </ol></div></div></div>
 </section>
 <section class="sec">
   <div class="wrap">
-    <div class="head"><h2>What each source needs</h2><p>If a license or a permission is missing, that source is marked as not read and the rest carry&nbsp;on.</p></div>
-    <table class="table table-wide">
-      <thead><tr><th scope="col">Source</th><th scope="col">Looks for</th><th scope="col">Permission</th><th scope="col">License</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Entra ID</th><td data-label="Looks for"><div>Who holds admin roles and for how long, MFA registration, <a href="/conditional-access/">Conditional Access</a> gaps, guests, groups that lead to privileged access, and app credentials</div></td><td data-label="Permission"><div><code>RoleManagement<wbr>.Read.Directory</code><br><code>Policy<wbr>.Read.All</code><br><code>Application<wbr>.Read.All</code><br><code>AuditLog<wbr>.Read.All</code></div></td><td data-label="License"><div>Any plan. Risky users and just-in-time roles need Entra ID&nbsp;P2.</div></td></tr>
-        <tr><th scope="row">Defender for Endpoint</th><td data-label="Looks for"><div>Known flaws on each device, and computers whose protection is missing or unhealthy</div></td><td data-label="Permission"><div><code>SecurityRecommendation<wbr>.Read.All</code><br><code>Machine<wbr>.Read.All</code></div></td><td data-label="License"><div>Defender for Endpoint</div></td></tr>
-        <tr><th scope="row">Intune</th><td data-label="Looks for"><div>Unmanaged and non-compliant devices, policies assigned to nobody, and phones without app protection</div></td><td data-label="Permission"><div><code>DeviceManagementManagedDevices<wbr>.Read.All</code><br><code>DeviceManagementConfiguration<wbr>.Read.All</code><br><code>DeviceManagementApps<wbr>.Read.All</code></div></td><td data-label="License"><div>Intune</div></td></tr>
-        <tr><th scope="row">Exchange and Teams</th><td data-label="Looks for"><div>Mail forwarded to outside addresses, DKIM, SPF and DMARC, Safe Links and Safe Attachments, and who outside can call or&nbsp;chat</div></td><td data-label="Permission"><div>A separate identity with a read-only Exchange role and Teams Reader. You can decline this&nbsp;one.</div></td><td data-label="License"><div>Safe Links and Safe Attachments need Defender for Office&nbsp;365</div></td></tr>
-        <tr><th scope="row">SharePoint and OneDrive</th><td data-label="Looks for"><div>Links that work without signing in, resharing by guests, and old sign-in methods</div></td><td data-label="Permission"><div><code>SharePointTenantSettings<wbr>.Read.All</code></div></td><td data-label="License"><div>Any plan with SharePoint</div></td></tr>
-        <tr><th scope="row">Defender XDR</th><td data-label="Looks for"><div>Open incidents and their age, detection rules that are switched off, and hunting results</div></td><td data-label="Permission"><div><code>SecurityIncident<wbr>.Read.All</code><br><code>CustomDetection<wbr>.Read.All</code><br><code>ThreatHunting<wbr>.Read.All</code></div></td><td data-label="License"><div>Defender XDR. With Business Premium, hunting needs an&nbsp;add-on.</div></td></tr>
-        <tr><th scope="row">Secure Score</th><td data-label="Looks for"><div>Microsoft’s own score, and the settings that would raise&nbsp;it</div></td><td data-label="Permission"><div><code>SecurityEvents<wbr>.Read.All</code></div></td><td data-label="License"><div>Any&nbsp;plan</div></td></tr>
-        <tr><th scope="row">Azure</th><td data-label="Looks for"><div>Defender for Cloud recommendations, role assignments, resources reachable from the internet, and&nbsp;cost</div></td><td data-label="Permission"><div>Reader, Security Reader and Cost Management Reader on the subscriptions you&nbsp;choose</div></td><td data-label="License"><div>Compliance standards need a paid Defender for Cloud&nbsp;plan</div></td></tr>
-        <tr><th scope="row">Sentinel</th><td data-label="Looks for"><div>Which logs arrive, which rules can’t fire, and read-only hunting queries</div></td><td data-label="Permission"><div>Log Analytics Data Reader on that workspace</div></td><td data-label="License"><div>Only if you use Sentinel</div></td></tr>
-        <tr><th scope="row">Threat intelligence</th><td data-label="Looks for"><div>CISA’s list of exploited flaws and government advisories, compared with what you&nbsp;run</div></td><td data-label="Permission"><div>None for CISA’s&nbsp;list</div></td><td data-label="License"><div>Defender Threat Intelligence adds Microsoft’s articles</div></td></tr>
-      </tbody>
-    </table>
+    <div class="head"><h2>What each source needs</h2><p>Pick a source. If its license or permission is missing, it’s marked as not read and the rest carry&nbsp;on.</p></div>
+    <div class="explore explore-long" data-explore data-glow style="--n:10">
+      <section class="x-item"><h3><button type="button" id="x3-0" aria-controls="x3-0p"><span>Entra ID</span></button></h3><div class="x-panel" id="x3-0p" role="region" aria-labelledby="x3-0"><div><p class="x-lead">Who holds admin roles and for how long, MFA registration, <a href="/conditional-access/">Conditional Access</a> gaps, guests, groups that lead to privileged access, and app credentials</p><ul class="finds"><li class="f-critical"><i aria-hidden="true"></i><span><strong>Shared admin account holds Global Administrator, with no MFA</strong><span>Found in the live demo</span></span><em>Critical</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Any plan. Risky users and just-in-time roles need Entra ID&nbsp;P2.</dd></div><div><dt>Permission</dt><dd><code>RoleManagement<wbr>.Read.Directory</code><br><code>Policy<wbr>.Read.All</code><br><code>Application<wbr>.Read.All</code><br><code>AuditLog<wbr>.Read.All</code></dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-1" aria-controls="x3-1p"><span>Defender for Endpoint</span></button></h3><div class="x-panel" id="x3-1p" role="region" aria-labelledby="x3-1"><div><p class="x-lead">Known flaws on each device, and computers whose protection is missing or unhealthy</p><ul class="finds"><li class="f-critical"><i aria-hidden="true"></i><span><strong>Update Cisco AnyConnect on 2 devices</strong><span>Found in the live demo</span></span><em>Critical</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Defender for Endpoint</dd></div><div><dt>Permission</dt><dd><code>SecurityRecommendation<wbr>.Read.All</code><br><code>Machine<wbr>.Read.All</code></dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-2" aria-controls="x3-2p"><span>Intune</span></button></h3><div class="x-panel" id="x3-2p" role="region" aria-labelledby="x3-2"><div><p class="x-lead">Unmanaged and non-compliant devices, policies assigned to nobody, and phones without app protection</p><ul class="finds"><li class="f-medium"><i aria-hidden="true"></i><span><strong>34 Entra devices aren’t managed by Intune</strong><span>Found in the live demo</span></span><em>Medium</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Intune</dd></div><div><dt>Permission</dt><dd><code>DeviceManagementManagedDevices<wbr>.Read.All</code><br><code>DeviceManagementConfiguration<wbr>.Read.All</code><br><code>DeviceManagementApps<wbr>.Read.All</code></dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-3" aria-controls="x3-3p"><span>Exchange and Teams</span></button></h3><div class="x-panel" id="x3-3p" role="region" aria-labelledby="x3-3"><div><p class="x-lead">Mail forwarded to outside addresses, DKIM, SPF and DMARC, Safe Links and Safe Attachments, and who outside can call or&nbsp;chat</p><ul class="finds"><li class="f-medium"><i aria-hidden="true"></i><span><strong>2 mailboxes forward mail outside the organization</strong><span>Found in the live demo</span></span><em>Medium</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Safe Links and Safe Attachments need Defender for Office&nbsp;365</dd></div><div><dt>Permission</dt><dd>A separate identity with a read-only Exchange role and Teams Reader. You can decline this&nbsp;one.</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-4" aria-controls="x3-4p"><span>SharePoint and OneDrive</span></button></h3><div class="x-panel" id="x3-4p" role="region" aria-labelledby="x3-4"><div><p class="x-lead">Links that work without signing in, resharing by guests, and old sign-in methods</p><ul class="finds"><li class="f-medium"><i aria-hidden="true"></i><span><strong>Files can be shared with links that need no sign-in</strong><span>Found in the live demo</span></span><em>Medium</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Any plan with SharePoint</dd></div><div><dt>Permission</dt><dd><code>SharePointTenantSettings<wbr>.Read.All</code></dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-5" aria-controls="x3-5p"><span>Defender XDR</span></button></h3><div class="x-panel" id="x3-5p" role="region" aria-labelledby="x3-5"><div><p class="x-lead">Open incidents and their age, detection rules that are switched off, and hunting results</p><ul class="finds"><li class="f-medium"><i aria-hidden="true"></i><span><strong>Defender switched off a custom detection rule by itself</strong><span>Found in the live demo</span></span><em>Medium</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Defender XDR. With Business Premium, hunting needs an&nbsp;add-on.</dd></div><div><dt>Permission</dt><dd><code>SecurityIncident<wbr>.Read.All</code><br><code>CustomDetection<wbr>.Read.All</code><br><code>ThreatHunting<wbr>.Read.All</code></dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-6" aria-controls="x3-6p"><span>Secure Score</span></button></h3><div class="x-panel" id="x3-6p" role="region" aria-labelledby="x3-6"><div><p class="x-lead">Microsoft’s own score, and the settings that would raise&nbsp;it</p><ul class="finds"><li class="f-low"><i aria-hidden="true"></i><span><strong>SMTP AUTH isn’t disabled</strong><span>3 points available in the live demo</span></span><em>Low</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Any&nbsp;plan</dd></div><div><dt>Permission</dt><dd><code>SecurityEvents<wbr>.Read.All</code></dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-7" aria-controls="x3-7p"><span>Azure</span></button></h3><div class="x-panel" id="x3-7p" role="region" aria-labelledby="x3-7"><div><p class="x-lead">Defender for Cloud recommendations, role assignments, resources reachable from the internet, and&nbsp;cost</p><ul class="finds"><li class="f-high"><i aria-hidden="true"></i><span><strong>Remote desktop is open to the internet</strong><span>Found in the live demo</span></span><em>High</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Compliance standards need a paid Defender for Cloud&nbsp;plan</dd></div><div><dt>Permission</dt><dd>Reader, Security Reader and Cost Management Reader on the subscriptions you&nbsp;choose</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-8" aria-controls="x3-8p"><span>Sentinel</span></button></h3><div class="x-panel" id="x3-8p" role="region" aria-labelledby="x3-8"><div><p class="x-lead">Which logs arrive, which rules can’t fire, and read-only hunting queries</p><dl class="facts"><div><dt>License</dt><dd>Only if you use Sentinel</dd></div><div><dt>Permission</dt><dd>Log Analytics Data Reader on that workspace</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x3-9" aria-controls="x3-9p"><span>Threat intelligence</span></button></h3><div class="x-panel" id="x3-9p" role="region" aria-labelledby="x3-9"><div><p class="x-lead">CISA’s list of exploited flaws and government advisories, compared with what you&nbsp;run</p><ul class="finds"><li class="f-critical"><i aria-hidden="true"></i><span><strong>CVE-2020-3433, known to be exploited, is on 2 devices</strong><span>Found in the live demo</span></span><em>Critical</em></li></ul><dl class="facts"><div><dt>License</dt><dd>Defender Threat Intelligence adds Microsoft’s articles</dd></div><div><dt>Permission</dt><dd>None for CISA’s&nbsp;list</dd></div></dl></div></div></section>
+    </div>
     <p class="after">A script reads Active Directory. <a href="/on-prem-attack-paths/">See how it&nbsp;works</a></p>
   </div>
 </section>
 
 <section class="sec deep">
   <div class="wrap">
+    <div class="head"><h2>See what it read</h2><p>Three screens from the live&nbsp;demo.</p></div>
     <div class="story" data-story>
     <div class="chapter"><div class="chapter-text">
-      <div class="beat" data-at="276,132,1128,51" data-phone="14,228,364,99" style="--hl:var(--green)"><h2>Every source, by name</h2><p>This example has Business Premium with the Entra ID P2 add-on, and <span class="k">all 38 sources were&nbsp;read</span>.</p></div>
+      <div class="beat" data-at="276,132,1128,51" data-phone="14,228,364,99" style="--hl:var(--green)"><h3>Every source, by name</h3><p>This example has Business Premium with the Entra ID P2 add-on, and <span class="k">all 38 sources were&nbsp;read</span>.</p></div>
       <div class="beat" data-at="738,284,310,222" data-phone="10,522,372,120" style="--hl:var(--blue)"><p>Each one shows <span class="k">when it was last read and what it found</span>. If a license or a permission keeps one out of reach, it says which, and it never counts as a&nbsp;pass.</p></div>
     </div><figure class="shot" data-name="Coverage">
       <a href="/demo/sources/" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/coverage-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/coverage-v172e.webp" width="1440" height="900" alt="The Coverage page: all 38 sources collected, none incomplete and none unconnected, each with when it was last read and how many findings it has." loading="lazy" decoding="async"></picture></a>
     </figure></div>
     <div class="chapter"><div class="chapter-text">
-      <div class="beat" data-at="282,194,542,78" data-phone="28,330,342,118" style="--hl:var(--blue)"><h2>Microsoft 365 settings</h2><p>Mail, sign-in, Safe Links, Teams, SharePoint and OneDrive settings are each read and <span class="k">compared with the last&nbsp;run</span>.</p><p>Where Secure Score covers the same setting you see one item, not&nbsp;two.</p></div>
+      <div class="beat" data-at="282,194,542,78" data-phone="28,330,342,118" style="--hl:var(--blue)"><h3>Microsoft 365 settings</h3><p>Mail, sign-in, Safe Links, Teams, SharePoint and OneDrive settings are each read and <span class="k">compared with the last&nbsp;run</span>.</p><p>Where Secure Score covers the same setting you see one item, not&nbsp;two.</p></div>
       <div class="beat" data-at="284,770,720,102" data-phone="28,356,342,46" style="--hl:var(--amber)"><p>Where a setting changed, you see <span class="k">what it was before</span>. Here, a second mailbox has started forwarding mail outside the company.</p></div>
     </div><figure class="shot" data-name="Microsoft 365 settings">
       <a href="/demo/sources/?view=m365" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/m365-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/m365-v172e.webp" width="1440" height="900" alt="The Microsoft 365 settings page: five new findings, one changed and two no longer raised since the last run." loading="lazy" decoding="async"></picture></a>
     </figure></div>
     <div class="chapter"><div class="chapter-text">
-      <div class="beat" data-at="338,640,1010,254" data-phone="14,280,362,108" style="--hl:var(--red)"><h2>One account leads to another</h2><p>Roles, groups, app owners and guests add up to routes an attacker could follow. RoadRunner Secure finds <span class="k">the routes to your most powerful roles</span>.</p></div>
+      <div class="beat" data-at="338,640,1010,254" data-phone="14,280,362,108" style="--hl:var(--red)"><h3>One account leads to another</h3><p>Roles, groups, app owners and guests add up to routes an attacker could follow. RoadRunner Secure finds <span class="k">the routes to your most powerful roles</span>.</p></div>
       <div class="beat" data-at="276,290,1128,58" data-phone="10,572,372,126" style="--hl:var(--amber)"><p>Here, the shared admin account is <span class="k">one step from Global Administrator</span>.</p></div>
       <div class="beat" style="--hl:var(--blue)"><p>Each route comes with the change that closes&nbsp;it.</p><p>All three screens are in the live demo. Select the picture to open&nbsp;one.</p></div>
     </div><figure class="shot" data-name="Attack paths">
@@ -101,33 +99,19 @@
 
 <section class="sec">
   <div class="wrap">
-    <div class="open">
-      <h2>Devices nobody looks after</h2>
-      <div class="cols">
-        <p>RoadRunner Secure joins the device lists of Entra&nbsp;ID, Intune and Defender for Endpoint, and counts the devices that signed in during the last 90 days and which tools cover&nbsp;them.</p>
-        <p>Devices that sign in but are in neither Intune nor Defender are named, so someone can enroll them or switch them off. If either list wasn’t read, that figure isn’t given rather than guessed.</p>
-      </div>
+    <div class="head"><h2>Easy to miss</h2></div>
+    <div class="shows shows-2" data-seq>
+      <article class="show" data-glow style="--d:0"><div><h3>Devices nobody looks after</h3><p>RoadRunner Secure joins the device lists of Entra&nbsp;ID, Intune and Defender for Endpoint, and names the ones that sign in but aren’t looked after, so someone can enroll them or switch them&nbsp;off.</p></div><div class="show-it"><dl class="facts"><div><dt>In Entra ID</dt><dd>198 devices</dd></div><div><dt>In Intune</dt><dd>164 devices</dd></div><div><dt>Sign in, not in Intune</dt><dd>29 devices</dd></div></dl></div></article>
+      <article class="show" data-glow style="--d:1"><div><h3>Which log to add next</h3><p>Coverage maps your logs against MITRE ATT&amp;CK, technique by technique. It ranks the logs you don’t collect by what each would let you see. The ones your plan can switch on come&nbsp;first.</p></div><div class="show-it"><dl class="facts"><div><dt>Visible</dt><dd>Does a relevant log contain records?</dd></div><div><dt>Detectable</dt><dd>Is a detection rule deployed?</dd></div><div><dt>Observed</dt><dd>Has it appeared in an incident?</dd></div></dl></div></article>
     </div>
+    <p class="after"><a href="/demo/estate/devices/">See the devices in the&nbsp;demo</a></p>
   </div>
 </section>
 
-<section class="sec wash">
+<section class="ask ask-town">
+  <picture class="ask-still" data-drift><source media="(max-width:760px)" srcset="/assets/img/close/town-phone.webp" width="860" height="1372"><img src="/assets/img/close/town.webp" width="2000" height="1030" alt="" loading="lazy" decoding="async"></picture>
   <div class="wrap">
-    <div class="open">
-      <h2>Which log to add next</h2>
-      <div class="cols">
-        <p>Coverage maps what your logs let you see and detect against MITRE ATT&amp;CK, technique by technique, and marks the techniques already seen in your incidents.</p>
-        <p>It ranks the logs you don’t collect by what each would make visible, and those seen in your incidents count most. Logs your current plan can switch on come first. Logs that need a purchase or a Sentinel workspace are listed apart, each with its&nbsp;cost.</p>
-      </div>
-    </div>
-    <p class="after"><a href="/demo/sources/?view=attack">See the ATT&amp;CK map in the&nbsp;demo</a></p>
-  </div>
-</section>
-
-<section class="sec ask">
-  <div class="wrap">
-    <div><h2>Not sure about licenses?</h2><p>Tell us which Microsoft plans you have, and we’ll tell you what it can and can’t&nbsp;read.</p></div>
-    <p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a></p>
+    <div class="ask-words"><h2>Not sure about licenses?</h2><p>Tell us which Microsoft plans you have, and we’ll tell you what it can and can’t&nbsp;read.</p><p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a></p></div>
   </div>
 </section>
   </main>
@@ -147,6 +131,6 @@
       <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
     </div>
   </footer>
-  <script src="/script.js?v=8a435d45dd" defer></script>
+  <script src="/script.js?v=f00ca8056d" defer></script>
 </body>
 </html>

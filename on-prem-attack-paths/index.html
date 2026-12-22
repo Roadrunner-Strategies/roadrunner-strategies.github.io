@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
   <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+  <link rel="stylesheet" href="/styles.css?v=f5f8c2dc06">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -73,38 +73,34 @@
 <section class="sec wash">
   <div class="wrap">
     <div class="head"><h2>What the script checks</h2><p>It has 13 parts. Quick mode runs the first three. If a part fails, the others still run, and the app says which one&nbsp;failed.</p></div>
-    <table class="table table-pair table-tight">
-      <thead><tr><th scope="col">Part</th><th scope="col">What it reads</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Attack paths</th><td>Delegation, accounts whose passwords can be cracked offline (Kerberoasting and AS-REP roasting), SID history, and rights over AdminSDHolder, Domain Admins and the domain controllers</td></tr>
-        <tr><th scope="row">Privileged groups</th><td>Who holds Domain, Enterprise and Schema Admin, the operator groups, the age of the krbtgt password, and admins who are inactive or outside Protected Users</td></tr>
-        <tr><th scope="row">Password policy</th><td>Password, lockout and history settings, and reversible encryption</td></tr>
-        <tr><th scope="row">Permissions</th><td>Who can replicate passwords (DCSync), and who can change privileged groups, domain controllers, krbtgt and linked Group&nbsp;Policy</td></tr>
-        <tr><th scope="row">Local admin passwords</th><td>Whether LAPS manages them, and on how many computers</td></tr>
-        <tr><th scope="row">Stale accounts</th><td>Accounts and computers nobody uses, old operating systems, duplicate service names, and passwords left in descriptions</td></tr>
-        <tr><th scope="row">Certificate services</th><td>Certificate templates and CA settings that could be abused, from ESC1 to&nbsp;ESC9</td></tr>
-        <tr><th scope="row">Trusts</th><td>SID filtering, RC4, delegation across trusts and selective authentication</td></tr>
-        <tr><th scope="row">Group Policy</th><td>Who can edit policies, passwords stored in SYSVOL, user rights on domain controllers, and Kerberos policy</td></tr>
-        <tr><th scope="row">Hardening</th><td>LDAP signing and channel binding, SMB, NTLM and LSA settings, the Print Spooler, machine account quota and weak fine-grained password policies</td></tr>
-        <tr><th scope="row">Health</th><td>Replication, backups, time, FSMO roles, DNS and the Recycle&nbsp;Bin</td></tr>
-        <tr><th scope="row">Layout</th><td>Domains, sites, subnets, domain controllers and&nbsp;trusts</td></tr>
-        <tr><th scope="row">Event logs</th><td>Seven days of security events, such as additions to privileged groups and bursts of failed sign-ins, and whether auditing is&nbsp;on</td></tr>
-      </tbody>
-    </table>
+    <div class="cells cells-tight" data-seq data-glow style="--cols:3;--last:3;--last2:2">
+      <div style="--d:0"><h3>Attack paths</h3><p>Delegation, accounts whose passwords can be cracked offline (Kerberoasting and AS-REP roasting), SID history, and rights over AdminSDHolder, Domain Admins and the domain controllers</p></div>
+      <div style="--d:1"><h3>Privileged groups</h3><p>Who holds Domain, Enterprise and Schema Admin, the operator groups, the age of the krbtgt password, and admins who are inactive or outside Protected Users</p></div>
+      <div style="--d:2"><h3>Password policy</h3><p>Password, lockout and history settings, and reversible encryption</p></div>
+      <div style="--d:3"><h3>Permissions</h3><p>Who can replicate passwords (DCSync), and who can change privileged groups, domain controllers, krbtgt and linked Group&nbsp;Policy</p></div>
+      <div style="--d:4"><h3>Local admin passwords</h3><p>Whether LAPS manages them, and on how many computers</p></div>
+      <div style="--d:5"><h3>Stale accounts</h3><p>Accounts and computers nobody uses, old operating systems, duplicate service names, and passwords left in descriptions</p></div>
+      <div style="--d:6"><h3>Certificate services</h3><p>Certificate templates and CA settings that could be abused, from ESC1 to&nbsp;ESC9</p></div>
+      <div style="--d:7"><h3>Trusts</h3><p>SID filtering, RC4, delegation across trusts and selective authentication</p></div>
+      <div style="--d:8"><h3>Group Policy</h3><p>Who can edit policies, passwords stored in SYSVOL, user rights on domain controllers, and Kerberos policy</p></div>
+      <div style="--d:9"><h3>Hardening</h3><p>LDAP signing and channel binding, SMB, NTLM and LSA settings, the Print Spooler, machine account quota and weak fine-grained password policies</p></div>
+      <div style="--d:10"><h3>Health</h3><p>Replication, backups, time, FSMO roles, DNS and the Recycle&nbsp;Bin</p></div>
+      <div style="--d:11"><h3>Layout</h3><p>Domains, sites, subnets, domain controllers and&nbsp;trusts</p></div>
+      <div style="--d:12"><h3>Event logs</h3><p>Seven days of security events, such as additions to privileged groups and bursts of failed sign-ins, and whether auditing is&nbsp;on</p></div>
+    </div>
     <p class="after">Each finding cites Microsoft’s guidance and, where they apply, CIS, the ASD, NSA and CISA guidance on Active Directory, and MITRE ATT&amp;CK.</p>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="open">
-      <h2>Running it</h2>
-      <div class="run">
+    <div class="head"><h2>Running it</h2></div>
+    <div class="side">
+      <div>
         <p>It needs Windows PowerShell 5.1 or later with the ActiveDirectory and GroupPolicy modules, on a computer joined to the domain. It’s one readable file, so your AD administrator can go through it&nbsp;first.</p>
-        <pre class="code"><code>.\rrsecure-onprem-collector.ps1 <span>-ValidateOnly</span>
-.\rrsecure-onprem-collector.ps1 <span>-Mode Full</span> <span>-OutputPath .\rr-onprem.json</span></code></pre>
         <p>The first line checks that everything it needs is there. The second writes one JSON file on your computer. Nothing is sent anywhere: you open the file, and if you’re happy with it, upload it to your own RoadRunner Secure&nbsp;app.</p>
       </div>
+      <div class="terminal"><p>Windows PowerShell</p><pre><code><i>PS&gt;</i> .\rrsecure-onprem-collector.ps1 <span>-ValidateOnly</span></code><code><i>PS&gt;</i> .\rrsecure-onprem-collector.ps1 <span>-Mode Full</span> <span>-OutputPath .\rr-onprem.json</span></code></pre></div>
     </div>
   </div>
 </section>
@@ -112,29 +108,26 @@
 <section class="sec">
   <div class="wrap">
     <div class="head"><h2>What it doesn’t do</h2></div>
-    <table class="table table-pair">
-      <thead><tr><th scope="col">It doesn’t</th><th scope="col">Details</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Change anything</th><td>No object, group or setting in the directory is modified.</td></tr>
-        <tr><th scope="row">Read passwords</th><td>It never reads password hashes or LAPS passwords. If it finds a password left in a description or in SYSVOL, it records where, never the password.</td></tr>
-        <tr><th scope="row">Stay behind</th><td>No software, scheduled task or open port is left on your servers.</td></tr>
-        <tr><th scope="row">See everything</th><td>It doesn’t collect who is logged on where, or who is a local administrator on each computer. Routes that depend on those won’t&nbsp;appear.</td></tr>
-      </tbody>
-    </table>
+    <div class="cells" data-seq data-glow style="--cols:4;--last:1;--last2:1">
+      <div style="--d:0"><h3>Change anything</h3><p>No object, group or setting in the directory is modified.</p></div>
+      <div style="--d:1"><h3>Read passwords</h3><p>It never reads password hashes or LAPS passwords. If it finds a password left in a description or in SYSVOL, it records where, never the password.</p></div>
+      <div style="--d:2"><h3>Stay behind</h3><p>No software, scheduled task or open port is left on your servers.</p></div>
+      <div style="--d:3"><h3>See everything</h3><p>It doesn’t collect who is logged on where, or who is a local administrator on each computer. Routes that depend on those won’t&nbsp;appear.</p></div>
+    </div>
   </div>
 </section>
 
 <section class="sec wash">
   <div class="wrap">
     <div class="head"><h2>Short answers</h2></div>
-    <dl class="faq"><div><dt>Does it need Domain Admin?</dt><dd>No. An account that can read the directory covers most of it. Some permission checks see more with delegated read access, the domain controller checks need Remote Registry, and reading their event logs usually needs more than a standard account.</dd></div><div><dt>Is this BloodHound?</dt><dd>No. BloodHound is a graph tool for specialists, and it also collects who is logged on where, which this script doesn’t. RoadRunner Secure turns the routes it finds into ranked work with steps, next to the rest of your Microsoft list.</dd></div><div><dt>How often does it run?</dt><dd>When your team runs it. The script never schedules itself, so Active Directory is as current as the last file you uploaded.</dd></div></dl>
+    <div class="faq faq-3"><div><details><summary>Does it need Domain Admin?</summary><div><p>No. An account that can read the directory covers most of it. Some permission checks see more with delegated read access, the domain controller checks need Remote Registry, and reading their event logs usually needs more than a standard account.</p></div></details></div><div><details><summary>Is this BloodHound?</summary><div><p>No. BloodHound is a graph tool for specialists, and it also collects who is logged on where, which this script doesn’t. RoadRunner Secure turns the routes it finds into ranked work with steps, next to the rest of your Microsoft list.</p></div></details></div><div><details><summary>How often does it run?</summary><div><p>When your team runs it. The script never schedules itself, so Active Directory is as current as the last file you uploaded.</p></div></details></div></div>
   </div>
 </section>
 
-<section class="sec ask">
+<section class="ask ask-tunnel">
+  <picture class="ask-still" data-drift><source media="(max-width:760px)" srcset="/assets/img/close/tunnel-phone.webp" width="860" height="1372"><img src="/assets/img/close/tunnel.webp" width="2000" height="1030" alt="" loading="lazy" decoding="async"></picture>
   <div class="wrap">
-    <div><h2>Show your AD administrator</h2><p>The demo has the full result: the route map, the layout, the fixes and a comparison between two&nbsp;runs.</p></div>
-    <p class="actions"><a class="btn btn-primary" href="/demo/onprem/">See it in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p>
+    <div class="ask-words"><h2>Show your AD administrator</h2><p>The demo has the full result: the route map, the layout, the fixes and a comparison between two&nbsp;runs.</p><p class="actions"><a class="btn btn-primary" href="/demo/onprem/">See it in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p></div>
   </div>
 </section>
   </main>
@@ -154,6 +147,6 @@
       <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
     </div>
   </footer>
-  <script src="/script.js?v=8a435d45dd" defer></script>
+  <script src="/script.js?v=f00ca8056d" defer></script>
 </body>
 </html>

@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
   <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+  <link rel="stylesheet" href="/styles.css?v=f5f8c2dc06">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -44,24 +44,28 @@
     <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">How it works</h1><p>It looks for the ways an attacker could get in, every day, and your team closes&nbsp;them.</p><p class="actions"><a class="btn btn-primary" href="/demo/">Open the live&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>It looks for ways in</h2><p>It looks in 38 places while you sleep, and it only&nbsp;reads.</p></div><div class="d-beat" aria-hidden="true"><h2>It finds the open ones</h2><p>Seven agents work out which of them attackers are using right&nbsp;now.</p></div><div class="d-beat" aria-hidden="true"><h2>Your brief is ready</h2><p>The most dangerous way in comes first, with the exact steps to close&nbsp;it.</p></div><div class="d-beat" aria-hidden="true"><h2>Your team closes them</h2><p>Every red light is a way in. They go out one by&nbsp;one.</p></div><div class="d-beat" aria-hidden="true"><h2>Someone tries again</h2><p>What you closed stays closed. What opened again is on tomorrow’s list.</p></div></div></div></div>
     <div class="scene-labels" aria-hidden="true"><ul class="n-list d-list"><li>Checks</li><li>Finds</li><li>Briefs&nbsp;you</li><li>You&nbsp;close</li><li>Checks&nbsp;again</li></ul></div>
   </div></div>
-  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
-      <li><span class="track-when">It looks for ways in</span><div class="track-what">It looks in 38 places while you sleep, and it only&nbsp;reads.</div></li>
-      <li><span class="track-when">It finds the open ones</span><div class="track-what">Seven agents work out which of them attackers are using right&nbsp;now.</div></li>
-      <li><span class="track-when">Your brief is ready</span><div class="track-what">The most dangerous way in comes first, with the exact steps to close&nbsp;it.</div></li>
-      <li><span class="track-when">Your team closes them</span><div class="track-what">Every red light is a way in. They go out one by&nbsp;one.</div></li>
-      <li><span class="track-when">Someone tries again</span><div class="track-what">What you closed stays closed. What opened again is on tomorrow’s list.</div></li>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-seq style="--n:5"><ol>
+      <li style="--d:0"><span class="track-when">It looks for ways in</span><div class="track-what">It looks in 38 places while you sleep, and it only&nbsp;reads.</div></li>
+      <li style="--d:1"><span class="track-when">It finds the open ones</span><div class="track-what">Seven agents work out which of them attackers are using right&nbsp;now.</div></li>
+      <li style="--d:2"><span class="track-when">Your brief is ready</span><div class="track-what">The most dangerous way in comes first, with the exact steps to close&nbsp;it.</div></li>
+      <li style="--d:3"><span class="track-when">Your team closes them</span><div class="track-what">Every red light is a way in. They go out one by&nbsp;one.</div></li>
+      <li style="--d:4"><span class="track-when">Someone tries again</span><div class="track-what">What you closed stays closed. What opened again is on tomorrow’s list.</div></li>
     </ol></div></div></div>
 </section>
 <section class="sec">
   <div class="wrap">
-    <div class="head"><h2>When it runs</h2><p>The default times, in UTC. You can change&nbsp;them.</p></div>
-    <div class="track" data-track><ol>
-      <li><span class="track-when">03:30</span><div class="track-what">Exchange Online and Teams settings are read, if you’ve allowed those&nbsp;checks.</div></li>
-      <li><span class="track-when">06:17</span><div class="track-what">Entra ID, Intune, Defender, Azure and the other sources you’ve approved are read. That’s the middle of the night in the&nbsp;US.</div></li>
-      <li><span class="track-when">Minutes later</span><div class="track-what">Seven agents go through the new results, and the day’s brief is written. Only incident triage uses an AI&nbsp;model.</div></li>
-      <li><span class="track-when">During the day</span><div class="track-what">Your team works the list. After a fix they can usually ask for a check on that one item, and don’t have to wait for the next morning.</div></li>
-      <li><span class="track-when">When you choose</span><div class="track-what">Your IT team runs a read-only script for <a href="/on-prem-attack-paths/">Active Directory</a> and uploads the file it&nbsp;writes.</div></li>
+    <div class="head"><h2>One day</h2><p>It works through the night, so the list is ready when your team is. These are the default times, in UTC. You can change&nbsp;them.</p></div>
+    <figure class="sky"><img src="/assets/img/close/sky.webp" width="2000" height="821" alt="The same desert from midnight to midnight: stars on the left, daylight on the right." loading="lazy" decoding="async">
+      <p class="sky-mark" style="--at:14.58%;--d:0"><b>03:30</b><span>Mail and&nbsp;Teams</span></p><p class="sky-mark" style="--at:26.17%;--d:1"><b>06:17</b><span>Everything else</span></p>
+      <p class="sky-day" style="--at:58.33%;--to:39.17%">Your team works the&nbsp;list</p>
+    </figure>
+    <div class="track" data-seq style="--n:4"><ol>
+      <li style="--d:0"><span class="track-when">03:30</span><div class="track-what">Exchange Online and Teams settings are read, if you’ve allowed those&nbsp;checks.</div></li>
+      <li style="--d:1"><span class="track-when">06:17</span><div class="track-what">Entra ID, Intune, Defender, Azure and the other sources you’ve approved are read. That’s the middle of the night in the&nbsp;US.</div></li>
+      <li style="--d:2"><span class="track-when">Minutes later</span><div class="track-what">Seven agents go through the new results, and the day’s brief is written. Only incident triage uses an AI&nbsp;model.</div></li>
+      <li style="--d:3"><span class="track-when">During the day</span><div class="track-what">Your team works the list. After a fix they can usually ask for a check on that one item, and don’t have to wait for the next morning.</div></li>
     </ol></div>
+    <p class="after">Active Directory is read when you choose: your IT team runs a <a href="/on-prem-attack-paths/">read-only script</a> and uploads the file it&nbsp;writes.</p>
   </div>
 </section>
 
@@ -98,60 +102,54 @@
 
 <section class="sec">
   <div class="wrap">
-    <div class="head"><h2>The rest of the product</h2></div>
-    <table class="table table-pair">
-      <thead><tr><th scope="col">Screen</th><th scope="col">What it’s for</th></tr></thead>
-      <tbody>
-        <tr><th scope="row"><a href="/demo/workbench/">Workbench</a></th><td>The ranked list itself, with owners, due dates, steps and decisions such as an accepted risk.</td></tr>
-        <tr><th scope="row"><a href="/demo/attack-paths/">Attack paths</a></th><td>How an ordinary account could become an administrator, and what closes the most&nbsp;routes.</td></tr>
-        <tr><th scope="row"><a href="/demo/estate/users/">People, devices and Azure</a></th><td>Every account, device and resource that was read, each with its own page and open problems.</td></tr>
-        <tr><th scope="row"><a href="/demo/sources/">Coverage</a></th><td>What was read, what wasn’t, and the permission or license that would fix&nbsp;it.</td></tr>
-        <tr><th scope="row"><a href="/demo/vciso/">AI vCISO</a></th><td>Answers about your own findings, with the evidence shown.</td></tr>
-        <tr><th scope="row"><a href="/demo/outbrief/">Reports</a></th><td>The leadership brief and full report as PDFs, and the whole work list as an Excel workbook.</td></tr>
-      </tbody>
-    </table>
+    <div class="head"><h2>Look around</h2><p>Six more screens. Each one opens in the live&nbsp;demo.</p></div>
+    <div class="explore" data-explore data-glow style="--n:6">
+      <section class="x-item"><h3><button type="button" id="x2-0" aria-controls="x2-0p"><span>Workbench</span></button></h3><div class="x-panel" id="x2-0p" role="region" aria-labelledby="x2-0"><div><p class="x-lead">The ranked list itself, with owners, due dates, steps and decisions such as an accepted risk.</p><a class="peek" href="/demo/workbench/" aria-label="Open this screen in the live demo"><img src="/assets/img/product/plan-v172e.webp" width="1440" height="900" alt="The Workbench: the ranked list, each item with an owner, the evidence and a due date." loading="lazy" decoding="async"></a></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x2-1" aria-controls="x2-1p"><span>Attack paths</span></button></h3><div class="x-panel" id="x2-1p" role="region" aria-labelledby="x2-1"><div><p class="x-lead">How an ordinary account could become an administrator, and what closes the most&nbsp;routes.</p><a class="peek" href="/demo/attack-paths/" aria-label="Open this screen in the live demo"><img src="/assets/img/product/attack-v172e.webp" width="1440" height="900" alt="Attack paths: three routes to the top roles, and a map of how each one runs." loading="lazy" decoding="async"></a></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x2-2" aria-controls="x2-2p"><span>People, devices and Azure</span></button></h3><div class="x-panel" id="x2-2p" role="region" aria-labelledby="x2-2"><div><p class="x-lead">Every account, device and resource that was read, each with its own page and open problems.</p><a class="peek" href="/demo/estate/users/" aria-label="Open this screen in the live demo"><img src="/assets/img/product/people-v172f.webp" width="1440" height="900" alt="People: 190 accounts, each with its roles, MFA method and last sign-in." loading="lazy" decoding="async"></a></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x2-3" aria-controls="x2-3p"><span>Coverage</span></button></h3><div class="x-panel" id="x2-3p" role="region" aria-labelledby="x2-3"><div><p class="x-lead">What was read, what wasn’t, and the permission or license that would fix&nbsp;it.</p><a class="peek" href="/demo/sources/" aria-label="Open this screen in the live demo"><img src="/assets/img/product/coverage-v172e.webp" width="1440" height="900" alt="Coverage: all 38 sources read, each with when it was last read and what it found." loading="lazy" decoding="async"></a></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x2-4" aria-controls="x2-4p"><span>Security operations</span></button></h3><div class="x-panel" id="x2-4p" role="region" aria-labelledby="x2-4"><div><p class="x-lead">Open Defender incidents, a daily brief for the shift, and rules and queries to&nbsp;copy.</p><a class="peek" href="/demo/soc/?view=build" aria-label="Open this screen in the live demo"><img src="/assets/img/product/soc-v172e.webp" width="1440" height="900" alt="Security operations: detection rules grouped by attack stage." loading="lazy" decoding="async"></a></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x2-5" aria-controls="x2-5p"><span>Reports</span></button></h3><div class="x-panel" id="x2-5p" role="region" aria-labelledby="x2-5"><div><p class="x-lead">The leadership brief and full report as PDFs, and the whole work list as an Excel workbook.</p><a class="peek peek-page" href="/demo/outbrief/" aria-label="Open this screen in the live demo"><img src="/assets/img/product/brief-2x-v172e.webp" width="1003" height="1298" alt="The first page of the leadership brief: this week’s decision, three actions and six figures." loading="lazy" decoding="async"></a></div></div></section>
+    </div>
   </div>
 </section>
 
-<section class="sec wash">
+<section class="sec">
   <div class="wrap">
-    <div class="head"><h2>The AI vCISO</h2><p>It answers from your own findings and shows the evidence it used. It runs on Azure OpenAI in your own subscription.</p></div>
-    <table class="table table-pair">
-      <thead><tr><th scope="col">Guided review</th><th scope="col">What it does</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Investigate an incident</th><td>Goes from the Defender incident to a contained, documented case</td></tr>
-        <tr><th scope="row">Assess an advisory</th><td>Says what a CISA or vendor advisory means for what you&nbsp;run</td></tr>
-        <tr><th scope="row">Profile a user or device</th><td>Who or what it is, what it can reach, and what it&nbsp;did</td></tr>
-        <tr><th scope="row">Plan the next log</th><td>Finds the log that closes the most gaps for the least&nbsp;cost</td></tr>
-        <tr><th scope="row">Validate a detection</th><td>Shows whether a detection rule would fire before you rely on&nbsp;it</td></tr>
-        <tr><th scope="row">Weekly leadership note</th><td>One page for the people who fund the&nbsp;work</td></tr>
-      </tbody>
-    </table>
-    <p class="after">In Run KQL, it can also turn a question in plain English into one read-only query. The query is checked and placed in the editor, and nothing runs until you press&nbsp;Run.</p>
+    <h2>The AI vCISO</h2>
+    <p class="say" data-say>Ask about your own findings. It answers from what was read, <b>shows the evidence it used, and says so when it has&nbsp;none.</b></p>
+    <div class="board board-dusk" data-glow><div class="side side-top">
+      <div class="chat"><p class="chat-q">What should I fix first this&nbsp;week?</p><div class="chat-a"><ul class="finds"><li class="f-critical"><i aria-hidden="true"></i><span><strong>Update Cisco AnyConnect Secure Mobility Client on 2 devices</strong><span>Known to be exploited. Act within 72 hours</span></span><em>First</em></li></ul><p class="x-from">Based on the action queue, weekly finding status and closure history. An example answer from the live&nbsp;demo.</p></div></div>
+      <div><h3>It also walks you through</h3><ul class="lines">
+        <li><strong>An incident</strong>From the Defender incident to a contained, documented case</li>
+        <li><strong>An advisory</strong>What a CISA or vendor warning means for what you&nbsp;run</li>
+        <li><strong>A user or a device</strong>Who or what it is, what it can reach, and what it&nbsp;did</li>
+        <li><strong>The next log to add</strong>The one that closes the most gaps for the least&nbsp;cost</li>
+        <li><strong>A detection rule</strong>Whether it would fire, before you rely on&nbsp;it</li>
+      </ul></div>
+    </div></div>
+    <p class="after">It runs on Azure OpenAI in your own subscription. It can also turn a question into a read-only query: the query is checked and placed in the editor, and nothing runs until you press&nbsp;Run.</p>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
     <div class="head"><h2>What you need</h2><p>We go through this with you. We don’t need an account in your tenant to keep it running.</p></div>
-    <table class="table table-pair">
-      <thead><tr><th scope="col">You need</th><th scope="col">Why</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">An Azure subscription</th><td>The app, the collector and the data live there. It can assess as many more as you approve.</td></tr>
-        <tr><th scope="row">Someone to install it</th><td>They need Contributor on that subscription and the right to assign roles, for the installation only. It takes about 90 minutes and ends with your first assessment.</td></tr>
-        <tr><th scope="row">A Global Administrator</th><td>Once, to approve the read-only permissions. The product holds no administrator role.</td></tr>
-        <tr><th scope="row">An Exchange administrator</th><td>Once, and only if you want the mail and Teams&nbsp;checks.</td></tr>
-        <tr><th scope="row">A Windows computer</th><td>One that’s joined to the domain, and only if you want Active Directory checked.</td></tr>
-      </tbody>
-    </table>
+    <div class="cells" data-seq data-glow style="--cols:3;--last:2;--last2:2">
+      <div style="--d:0"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 18H17a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7.1 10.6 3.75 3.75 0 0 0 6.5 18Z"/></svg><h3>An Azure subscription</h3><p>The app, the collector and the data live there. It can assess as many more as you approve.</p></div>
+      <div style="--d:1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></svg><h3>Someone to install it</h3><p>They need Contributor on that subscription and the right to assign roles, for the installation only. It takes about 90 minutes and ends with your first assessment.</p></div>
+      <div style="--d:2"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4.75 6v5.5c0 4.55 3.1 8.35 7.25 9.5 4.15-1.15 7.25-4.95 7.25-9.5V6L12 3Z"/><path d="m8.9 12.1 2.2 2.2 4.1-4.3"/></svg><h3>A Global Administrator</h3><p>Once, to approve the read-only permissions. The product holds no administrator role.</p></div>
+      <div style="--d:3"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.25" y="5.25" width="17.5" height="13.5" rx="2"/><path d="m3.75 7 8.25 6 8.25-6"/></svg><h3>An Exchange administrator</h3><p>Once, and only if you want the mail and Teams&nbsp;checks.</p></div>
+      <div style="--d:4"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4.75" y="5" width="14.5" height="10.5" rx="1.5"/><path d="M2.75 18.75h18.5"/></svg><h3>A Windows computer</h3><p>One that’s joined to the domain, and only if you want Active Directory checked.</p></div>
+    </div>
     <p class="after">Updates are signed, and you decide when each one is installed.</p>
   </div>
 </section>
 
-<section class="sec ask">
+<section class="ask ask-noon">
+  <picture class="ask-still" data-drift><source media="(max-width:760px)" srcset="/assets/img/close/noon-phone.webp" width="860" height="1372"><img src="/assets/img/close/noon.webp" width="2000" height="1030" alt="" loading="lazy" decoding="async"></picture>
   <div class="wrap">
-    <div><h2>See it with us</h2><p>Thirty minutes, live in the product. Bring whoever looks after your Microsoft environment.</p></div>
-    <p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a></p>
+    <div class="ask-words"><h2>See it with us</h2><p>Thirty minutes, live in the product. Bring whoever looks after your Microsoft environment.</p><p class="actions"><a class="btn btn-primary" href="/contact/">Book a walkthrough</a></p></div>
   </div>
 </section>
   </main>
@@ -171,6 +169,6 @@
       <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
     </div>
   </footer>
-  <script src="/script.js?v=8a435d45dd" defer></script>
+  <script src="/script.js?v=f00ca8056d" defer></script>
 </body>
 </html>

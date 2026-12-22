@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
   <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+  <link rel="stylesheet" href="/styles.css?v=f5f8c2dc06">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -44,90 +44,60 @@
     <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">Where your data lives</h1><p>RoadRunner Secure runs in your Azure subscription. Your findings don’t come to us. This page lists what&nbsp;does.</p></div><div class="d-beat" aria-hidden="true"><h2>Your findings live here</h2><p>Findings, evidence, names and reports are kept in your own Azure subscription.</p></div><div class="d-beat" aria-hidden="true"><h2>You choose who gets in</h2><p>Only people on your list can open it. We don’t need an account in your tenant to run&nbsp;it.</p></div><div class="d-beat" aria-hidden="true"><h2>What we receive</h2><p>Your company, your IDs, your contract and license, and your version. None of it is a finding.</p></div><div class="d-beat" aria-hidden="true"><h2>The findings stay</h2><p>If you stop, they’re still in your subscription. You can keep them or delete&nbsp;them.</p></div></div></div></div>
     <div class="scene-labels" aria-hidden="true"><p class="l-tag">Your findings</p><p class="l-tag">RoadRunner Secure</p><p class="l-tag">Not on your&nbsp;list</p><ul hidden><li>Company name, domain and contacts</li><li>Tenant and subscription IDs</li><li>Contract dates and license&nbsp;status</li><li>Version and installation receipts</li></ul></div>
   </div></div>
-  <div class="scene-plain"><div class="wrap"><div class="bound" data-seq><div class="bound-in"><h2>Stays in your subscription</h2><ul><li style="--d:0">Findings, evidence and&nbsp;logs</li><li style="--d:1">Names of people and devices</li><li style="--d:2">Reports, notes and exports</li><li style="--d:3">Questions you ask the AI&nbsp;vCISO</li></ul></div><div class="bound-out"><h2>What we receive</h2><ul><li style="--d:0">Company name, domain and contacts</li><li style="--d:1">Tenant and subscription IDs</li><li style="--d:2">Contract dates and license&nbsp;status</li><li style="--d:3">Version and installation receipts</li></ul></div></div></div></div>
+  <div class="scene-plain"><div class="wrap"><div class="bound" data-seq data-glow><div class="bound-in"><h2>Stays in your subscription</h2><ul><li style="--d:0">Findings, evidence and&nbsp;logs</li><li style="--d:1">Names of people and devices</li><li style="--d:2">Reports, notes and exports</li><li style="--d:3">Questions you ask the AI&nbsp;vCISO</li></ul></div><div class="bound-out"><h2>What we receive</h2><ul><li style="--d:0">Company name, domain and contacts</li><li style="--d:1">Tenant and subscription IDs</li><li style="--d:2">Contract dates and license&nbsp;status</li><li style="--d:3">Version and installation receipts</li></ul></div></div></div></div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="head"><h2>What goes where</h2></div>
-    <table class="table">
-      <thead><tr><th scope="col">What</th><th scope="col">Kept in</th><th scope="col">Sent to us?</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Findings, evidence and logs</th><td data-label="Kept in"><div>Your subscription</div></td><td data-label="Sent to us?"><div>No</div></td></tr>
-        <tr><th scope="row">Names of people and devices</th><td data-label="Kept in"><div>Your subscription</div></td><td data-label="Sent to us?"><div>No</div></td></tr>
-        <tr><th scope="row">Reports, notes and exports</th><td data-label="Kept in"><div>Your subscription</div></td><td data-label="Sent to us?"><div>No</div></td></tr>
-        <tr><th scope="row">Questions to the AI vCISO</th><td data-label="Kept in"><div>Your subscription. The model is Azure OpenAI in your own account.</div></td><td data-label="Sent to us?"><div>No</div></td></tr>
-        <tr><th scope="row">Company details</th><td data-label="Kept in"><div>Our partner and account&nbsp;portal</div></td><td data-label="Sent to us?"><div>Yes. Its name, domain, Azure region and budget figure, a contact’s email address, and the sign-in name of the person who installs it.</div></td></tr>
-        <tr><th scope="row">Tenant and subscription IDs</th><td data-label="Kept in"><div>Our license service</div></td><td data-label="Sent to us?"><div>Yes. The app sends them, with the name of the feature and its license keys, to check that your license is active. It does that about every 30 seconds while someone has it open, and every 15 minutes the rest of the&nbsp;time.</div></td></tr>
-        <tr><th scope="row">Contract dates and license status</th><td data-label="Kept in"><div>Our license service</div></td><td data-label="Sent to us?"><div>Yes</div></td></tr>
-        <tr><th scope="row">Changes made to your license</th><td data-label="Kept in"><div>Our license service</div></td><td data-label="Sent to us?"><div>Yes. We keep a record of who changed it and&nbsp;when.</div></td></tr>
-        <tr><th scope="row">Version and installation receipts</th><td data-label="Kept in"><div>Our license service</div></td><td data-label="Sent to us?"><div>Yes. A receipt says which version was installed and whether it worked. After a first installation, your installer also sends a check file with totals, such as how many findings there were. Neither holds the findings themselves.</div></td></tr>
-      </tbody>
-    </table>
+    <h2>What is sent to us, exactly</h2>
+    <p class="say" data-say>Findings, evidence, names, reports and the questions you ask the AI vCISO are <b>kept in your subscription and never sent to us.</b> These five things&nbsp;are.</p>
+    <div class="explore" data-explore data-glow style="--n:5">
+      <section class="x-item"><h3><button type="button" id="x6-0" aria-controls="x6-0p"><span>Company details</span></button></h3><div class="x-panel" id="x6-0p" role="region" aria-labelledby="x6-0"><div><p class="x-lead">Your company’s name, domain, Azure region and budget figure, a contact’s email address, and the sign-in name of the person who installs it.</p><dl class="facts"><div><dt>Kept in</dt><dd>Our partner and account&nbsp;portal</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x6-1" aria-controls="x6-1p"><span>Tenant and subscription IDs</span></button></h3><div class="x-panel" id="x6-1p" role="region" aria-labelledby="x6-1"><div><p class="x-lead">The app sends them, with the name of the feature and its license keys, to check that your license is&nbsp;active.</p><dl class="facts"><div><dt>Kept in</dt><dd>Our license service</dd></div><div><dt>How often</dt><dd>About every 30 seconds while someone has it open, and every 15 minutes the rest of the&nbsp;time</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x6-2" aria-controls="x6-2p"><span>Contract and license</span></button></h3><div class="x-panel" id="x6-2p" role="region" aria-labelledby="x6-2"><div><p class="x-lead">Your contract dates and license&nbsp;status.</p><dl class="facts"><div><dt>Kept in</dt><dd>Our license service</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x6-3" aria-controls="x6-3p"><span>Changes to your license</span></button></h3><div class="x-panel" id="x6-3p" role="region" aria-labelledby="x6-3"><div><p class="x-lead">A record of who changed it and&nbsp;when.</p><dl class="facts"><div><dt>Kept in</dt><dd>Our license service</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x6-4" aria-controls="x6-4p"><span>Version and receipts</span></button></h3><div class="x-panel" id="x6-4p" role="region" aria-labelledby="x6-4"><div><p class="x-lead">A receipt says which version was installed and whether it&nbsp;worked.</p><dl class="facts"><div><dt>Kept in</dt><dd>Our license service</dd></div><div><dt>After installing</dt><dd>Your installer also sends a check file with totals, such as how many findings there were. Neither holds the findings themselves.</dd></div></dl></div></div></section>
+    </div>
   </div>
 </section>
 
-<section class="sec wash">
+<section class="sec">
   <div class="wrap">
     <div class="head"><h2>It can read, not change</h2><p>The product reads with its own identities, and their permissions are read-only. It holds no administrator role, and we don’t need an account in your tenant to run&nbsp;it.</p></div>
-    <table class="table table-pair table-tight table-code">
-      <thead><tr><th scope="col">Permission</th><th scope="col">What it’s used for</th></tr></thead>
-      <tbody>
-        <tr><th scope="row"><code>Application<wbr>.Read.All</code></th><td>App credentials and their&nbsp;expiry</td></tr>
-        <tr><th scope="row"><code>AdministrativeUnit<wbr>.Read.All</code></th><td>Admin roles limited to part of the directory</td></tr>
-        <tr><th scope="row"><code>AuditLog<wbr>.Read.All</code></th><td>MFA registration and sign-ins. No phone numbers or&nbsp;keys.</td></tr>
-        <tr><th scope="row"><code>CustomDetection<wbr>.Read.All</code></th><td>Custom detection rules that are switched off</td></tr>
-        <tr><th scope="row"><code>Device<wbr>.Read.All</code></th><td>Devices known to Entra&nbsp;ID</td></tr>
-        <tr><th scope="row"><code>DeviceManagementApps<wbr>.Read.All</code></th><td>App protection policies for&nbsp;phones</td></tr>
-        <tr><th scope="row"><code>DeviceManagementConfiguration<wbr>.Read.All</code></th><td>Device compliance policies</td></tr>
-        <tr><th scope="row"><code>DeviceManagementManagedDevices<wbr>.Read.All</code></th><td>Devices managed by&nbsp;Intune</td></tr>
-        <tr><th scope="row"><code>Domain<wbr>.Read.All</code></th><td>Password expiry for each&nbsp;domain</td></tr>
-        <tr><th scope="row"><code>Group<wbr>.Read.All</code></th><td>Group owners and group settings</td></tr>
-        <tr><th scope="row"><code>GroupMember<wbr>.Read.All</code></th><td>Who is in the groups that policies name</td></tr>
-        <tr><th scope="row"><code>IdentityRiskyUser<wbr>.Read.All</code></th><td>Risky users, with Entra ID&nbsp;P2</td></tr>
-        <tr><th scope="row"><code>Organization<wbr>.Read.All</code></th><td>Which Microsoft licenses you&nbsp;have</td></tr>
-        <tr><th scope="row"><code>Policy<wbr>.Read.All</code></th><td>Conditional Access policies</td></tr>
-        <tr><th scope="row"><code>RoleManagement<wbr>.Read.Directory</code></th><td>Who holds admin&nbsp;roles</td></tr>
-        <tr><th scope="row"><code>SecurityEvents<wbr>.Read.All</code></th><td>Secure&nbsp;Score</td></tr>
-        <tr><th scope="row"><code>SecurityIncident<wbr>.Read.All</code></th><td>Defender incidents</td></tr>
-        <tr><th scope="row"><code>SharePointTenantSettings<wbr>.Read.All</code></th><td>SharePoint and OneDrive sharing settings</td></tr>
-        <tr><th scope="row"><code>ThreatHunting<wbr>.Read.All</code></th><td>Read-only hunting queries in Defender</td></tr>
-        <tr><th scope="row"><code>ThreatIntelligence<wbr>.Read.All</code></th><td>Microsoft’s threat intelligence articles</td></tr>
-        <tr><th scope="row"><code>User<wbr>.Read.All</code></th><td>Accounts and their&nbsp;names</td></tr>
-        <tr><th scope="row"><code>SecurityRecommendation<wbr>.Read.All</code></th><td>Defender for Endpoint: known flaws on devices</td></tr>
-        <tr><th scope="row"><code>Machine<wbr>.Read.All</code></th><td>Defender for Endpoint: device protection</td></tr>
-      </tbody>
-    </table>
-    <dl class="faq"><div><dt>In Azure</dt><dd>It uses Reader, Security Reader and Cost Management Reader on the subscriptions you choose. The app has <code>ThreatHunting.Read.All</code> of its own, for the hunting queries your team runs. It writes only to its own storage, in your subscription.</dd></div><div><dt>Mail and Teams</dt><dd>These checks use a separate identity with <code>Exchange.ManageAsApp</code>, <code>Organization.Read.All</code> and the Teams Reader role. Its role inside Exchange only allows commands that read. You can leave them&nbsp;out.</dd></div></dl>
+    <div class="explore" data-explore data-glow style="--n:6">
+      <section class="x-item"><h3><button type="button" id="x7-0" aria-controls="x7-0p"><span>Accounts and sign-ins</span></button></h3><div class="x-panel" id="x7-0p" role="region" aria-labelledby="x7-0"><div><p class="x-lead">5 permissions, to see who holds power and how they sign&nbsp;in.</p><dl class="facts facts-code"><div><dt><code>RoleManagement<wbr>.Read.Directory</code></dt><dd>Who holds admin&nbsp;roles</dd></div><div><dt><code>AdministrativeUnit<wbr>.Read.All</code></dt><dd>Admin roles limited to part of the directory</dd></div><div><dt><code>User<wbr>.Read.All</code></dt><dd>Accounts and their&nbsp;names</dd></div><div><dt><code>AuditLog<wbr>.Read.All</code></dt><dd>MFA registration and sign-ins. No phone numbers or&nbsp;keys.</dd></div><div><dt><code>IdentityRiskyUser<wbr>.Read.All</code></dt><dd>Risky users, with Entra ID&nbsp;P2</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x7-1" aria-controls="x7-1p"><span>Groups, apps and policies</span></button></h3><div class="x-panel" id="x7-1p" role="region" aria-labelledby="x7-1"><div><p class="x-lead">6 permissions, to see what gives people&nbsp;access.</p><dl class="facts facts-code"><div><dt><code>Group<wbr>.Read.All</code></dt><dd>Group owners and group settings</dd></div><div><dt><code>GroupMember<wbr>.Read.All</code></dt><dd>Who is in the groups that policies name</dd></div><div><dt><code>Application<wbr>.Read.All</code></dt><dd>App credentials and their&nbsp;expiry</dd></div><div><dt><code>Policy<wbr>.Read.All</code></dt><dd>Conditional Access policies</dd></div><div><dt><code>Domain<wbr>.Read.All</code></dt><dd>Password expiry for each&nbsp;domain</dd></div><div><dt><code>Organization<wbr>.Read.All</code></dt><dd>Which Microsoft licenses you&nbsp;have</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x7-2" aria-controls="x7-2p"><span>Devices</span></button></h3><div class="x-panel" id="x7-2p" role="region" aria-labelledby="x7-2"><div><p class="x-lead">6 permissions, to see what’s managed and what’s protected.</p><dl class="facts facts-code"><div><dt><code>Device<wbr>.Read.All</code></dt><dd>Devices known to Entra&nbsp;ID</dd></div><div><dt><code>DeviceManagementManagedDevices<wbr>.Read.All</code></dt><dd>Devices managed by&nbsp;Intune</dd></div><div><dt><code>DeviceManagementConfiguration<wbr>.Read.All</code></dt><dd>Device compliance policies</dd></div><div><dt><code>DeviceManagementApps<wbr>.Read.All</code></dt><dd>App protection policies for&nbsp;phones</dd></div><div><dt><code>SecurityRecommendation<wbr>.Read.All</code></dt><dd>Defender for Endpoint: known flaws on devices</dd></div><div><dt><code>Machine<wbr>.Read.All</code></dt><dd>Defender for Endpoint: device protection</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x7-3" aria-controls="x7-3p"><span>Incidents and threats</span></button></h3><div class="x-panel" id="x7-3p" role="region" aria-labelledby="x7-3"><div><p class="x-lead">5 permissions, to see what Defender sees.</p><dl class="facts facts-code"><div><dt><code>SecurityIncident<wbr>.Read.All</code></dt><dd>Defender incidents</dd></div><div><dt><code>CustomDetection<wbr>.Read.All</code></dt><dd>Custom detection rules that are switched off</dd></div><div><dt><code>ThreatHunting<wbr>.Read.All</code></dt><dd>Read-only hunting queries in Defender</dd></div><div><dt><code>ThreatIntelligence<wbr>.Read.All</code></dt><dd>Microsoft’s threat intelligence articles</dd></div><div><dt><code>SecurityEvents<wbr>.Read.All</code></dt><dd>Secure&nbsp;Score</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x7-4" aria-controls="x7-4p"><span>Azure</span></button></h3><div class="x-panel" id="x7-4p" role="region" aria-labelledby="x7-4"><div><p class="x-lead">Reader, Security Reader and Cost Management Reader, on the subscriptions you&nbsp;choose.</p><dl class="facts"><div><dt>Hunting</dt><dd>The app has <code>ThreatHunting<wbr>.Read.All</code> of its own, for the queries your team&nbsp;runs</dd></div><div><dt>Writes to</dt><dd>Only its own storage, in your subscription</dd></div></dl></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x7-5" aria-controls="x7-5p"><span>Files, mail and Teams</span></button></h3><div class="x-panel" id="x7-5p" role="region" aria-labelledby="x7-5"><div><p class="x-lead">The settings only. It can’t open a file or a message.</p><dl class="facts facts-code"><div><dt><code>SharePointTenantSettings<wbr>.Read.All</code></dt><dd>SharePoint and OneDrive sharing settings</dd></div><div><dt>Mail and Teams</dt><dd>A separate identity, which you can leave out. Its role inside Exchange only allows commands that&nbsp;read.</dd></div><div><dt>That identity uses</dt><dd><code>Exchange<wbr>.ManageAsApp</code>, <code>Organization<wbr>.Read.All</code> and the Teams Reader&nbsp;role</dd></div></dl></div></div></section>
+    </div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
     <div class="head"><h2>Access to install it</h2><p>This access is temporary. You approve it, and you remove it when the work is&nbsp;done.</p></div>
-    <table class="table">
-      <thead><tr><th scope="col">Who</th><th scope="col">Needs</th><th scope="col">When</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">The person who installs it</th><td data-label="Needs"><div>Contributor on the subscription that hosts it, the right to assign roles on the subscriptions it reads, and ownership of one app registration</div></td><td data-label="When"><div>During the installation and each&nbsp;update</div></td></tr>
-        <tr><th scope="row">A Global Administrator</th><td data-label="Needs"><div>To approve the permissions above</div></td><td data-label="When"><div>Once, and again if the permissions change</div></td></tr>
-        <tr><th scope="row">An Exchange administrator</th><td data-label="Needs"><div>To add the read-only role inside Exchange, if you want the mail&nbsp;checks</div></td><td data-label="When"><div>One sign-in</div></td></tr>
-        <tr><th scope="row">Whoever decides access</th><td data-label="Needs"><div>A list of the people who can open the app. Without it, only the person who ran the installation can.</div></td><td data-label="When"><div>Before it&nbsp;starts</div></td></tr>
-      </tbody>
-    </table>
+    <div class="cells" data-seq data-glow style="--cols:2;--last:1;--last2:1">
+      <div style="--d:0"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.75"/><path d="M4.75 20.25a7.25 7.25 0 0 1 14.5 0"/></svg><h3>The person who installs it</h3><p>Contributor on the subscription that hosts it, the right to assign roles on the subscriptions it reads, and ownership of one app registration. Needed for the installation and each&nbsp;update.</p></div>
+      <div style="--d:1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4.75 6v5.5c0 4.55 3.1 8.35 7.25 9.5 4.15-1.15 7.25-4.95 7.25-9.5V6L12 3Z"/><path d="m8.9 12.1 2.2 2.2 4.1-4.3"/></svg><h3>A Global Administrator</h3><p>Approves the permissions above. Needed once, and again if the permissions change.</p></div>
+      <div style="--d:2"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.25" y="5.25" width="17.5" height="13.5" rx="2"/><path d="m3.75 7 8.25 6 8.25-6"/></svg><h3>An Exchange administrator</h3><p>Adds the read-only role inside Exchange, if you want the mail checks. One sign-in.</p></div>
+      <div style="--d:3"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3.5 6.9 1.9 1.9 3.3-3.4"/><path d="m3.5 15.4 1.9 1.9 3.3-3.4"/><path d="M12 7.4h8.5M12 15.9h8.5"/></svg><h3>Whoever decides access</h3><p>Lists the people who can open the app, before it starts. Without a list, only the person who ran the installation can.</p></div>
+    </div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
     <div class="head"><h2>Other questions</h2></div>
-    <dl class="faq"><div><dt>Are updates signed?</dt><dd>Yes, every release is. The installer checks the signature and refuses a package that was altered. You decide when an update&nbsp;runs.</dd></div><div><dt>What happens if we stop?</dt><dd>The app locks and the daily assessment stops, so save the reports you want first. Your data stays in your subscription, and you can keep it or delete it. If you allowed the mail and Teams checks, that nightly job runs until you run our shutdown command. Microsoft bills you for the Azure resources until you delete&nbsp;them.</dd></div><div><dt>Can it read our email or files?</dt><dd>No. It has no permission to open mail, files or chats. When it searches Defender’s logs, a result can include details about a message, such as who sent it and its subject.</dd></div><div><dt>Can our MSP see our findings?</dt><dd>Only the people you give access to. The findings are stored in your tenant, not in theirs. If your MSP installs it, take their engineer off the list and remove the temporary access when they&nbsp;finish.</dd></div><div><dt>Found a vulnerability?</dt><dd>Write to <a href="mailto:drew@roadrunnersecure.com">drew@roadrunnersecure.com</a>. A person will&nbsp;reply.</dd></div></dl>
+    <div class="faq"><div><details><summary>Are updates signed?</summary><div><p>Yes, every release is. The installer checks the signature and refuses a package that was altered. You decide when an update&nbsp;runs.</p></div></details><details><summary>What happens if we stop?</summary><div><p>The app locks and the daily assessment stops, so save the reports you want first. Your data stays in your subscription, and you can keep it or delete it. If you allowed the mail and Teams checks, that nightly job runs until you run our shutdown command. Microsoft bills you for the Azure resources until you delete&nbsp;them.</p></div></details><details><summary>Can it read our email or files?</summary><div><p>No. It has no permission to open mail, files or chats. When it searches Defender’s logs, a result can include details about a message, such as who sent it and its subject.</p></div></details></div><div><details><summary>Can our MSP see our findings?</summary><div><p>Only the people you give access to. The findings are stored in your tenant, not in theirs. If your MSP installs it, take their engineer off the list and remove the temporary access when they&nbsp;finish.</p></div></details><details><summary>Found a vulnerability?</summary><div><p>Write to <a href="mailto:drew@roadrunnersecure.com">drew@roadrunnersecure.com</a>. A person will&nbsp;reply.</p></div></details></div></div>
   </div>
 </section>
 
-<section class="sec ask">
+<section class="ask ask-lantern">
+  <picture class="ask-still" data-drift><source media="(max-width:760px)" srcset="/assets/img/close/lantern-phone.webp" width="860" height="1372"><img src="/assets/img/close/lantern.webp" width="2000" height="1030" alt="" loading="lazy" decoding="async"></picture>
   <div class="wrap">
-    <div><h2>Security questionnaires</h2><p>Email yours to <a href="mailto:drew@roadrunnersecure.com">drew@roadrunnersecure.com</a> and we’ll fill it in and go through the installation with your IT&nbsp;lead.</p></div>
-    <p class="actions"><a class="btn btn-primary" href="mailto:drew@roadrunnersecure.com?subject=Security%20questionnaire">Email the questionnaire</a></p>
+    <div class="ask-words"><h2>Security questionnaires</h2><p>Email yours to <a href="mailto:drew@roadrunnersecure.com">drew@roadrunnersecure.com</a> and we’ll fill it in and go through the installation with your IT&nbsp;lead.</p><p class="actions"><a class="btn btn-primary" href="mailto:drew@roadrunnersecure.com?subject=Security%20questionnaire">Email the questionnaire</a></p></div>
   </div>
 </section>
   </main>
@@ -147,6 +117,6 @@
       <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
     </div>
   </footer>
-  <script src="/script.js?v=8a435d45dd" defer></script>
+  <script src="/script.js?v=f00ca8056d" defer></script>
 </body>
 </html>

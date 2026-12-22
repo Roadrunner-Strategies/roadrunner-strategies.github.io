@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
   <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+  <link rel="stylesheet" href="/styles.css?v=f5f8c2dc06">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -44,11 +44,11 @@
     <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">Conditional Access</h1><p>RoadRunner Secure shows who a policy would stop, before your team switches it&nbsp;on.</p><p class="actions"><a class="btn btn-primary" href="/demo/compliance/?view=conditional-access">See it in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>This policy only reports</h2><p>It notes who it would stop, and stops no one. In this example, three policies are like&nbsp;that.</p></div><div class="d-beat" aria-hidden="true"><h2>See who it would stop</h2><p>Switched on today, it would also stop your office copier and dispatch PC.<span class="g-count"><span><b>60</b>sign-ins would be stopped</span><span><b>0</b>stopped</span></span></p></div><div class="d-beat" aria-hidden="true"><h2>Your team sorts those out</h2><p>The copier gets a mail relay and the dispatch PC gets Outlook. The policy is ready when:<span class="g-list"><span>It has seen 30 sign-ins or more</span><span>It would block 1% or fewer</span><span>It would block no top administrator</span></span></p></div><div class="d-beat" aria-hidden="true"><h2>Your team lowers the gate</h2><p>With the emergency-access accounts left out, they switch it on. Microsoft stops the next&nbsp;try.</p></div></div></div></div>
     <div class="scene-labels" aria-hidden="true"></div>
   </div></div>
-  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
-      <li><span class="track-when">Three only report</span><div class="track-what">A report-only policy notes who it would stop, and stops no one. In this example, three policies are like&nbsp;that.</div></li>
-      <li><span class="track-when">See who it would stop</span><div class="track-what">Switched on today, one of them would block 60 sign-ins. Some are your own: the office copier and the dispatch PC.</div></li>
-      <li><span class="track-when">Your team sorts those out</span><div class="track-what">The copier gets a mail relay and the dispatch PC gets Outlook. The policy is ready when it has seen at least 30 sign-ins, would block 1% or fewer, and would block none of your top administrators.</div></li>
-      <li><span class="track-when">Your team switches it on</span><div class="track-what">They leave out the emergency-access accounts and tell the help desk that day. From then on, Microsoft stops what the policy&nbsp;covers.</div></li>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-seq style="--n:4"><ol>
+      <li style="--d:0"><span class="track-when">Three only report</span><div class="track-what">A report-only policy notes who it would stop, and stops no one. In this example, three policies are like&nbsp;that.</div></li>
+      <li style="--d:1"><span class="track-when">See who it would stop</span><div class="track-what">Switched on today, one of them would block 60 sign-ins. Some are your own: the office copier and the dispatch PC.</div></li>
+      <li style="--d:2"><span class="track-when">Your team sorts those out</span><div class="track-what">The copier gets a mail relay and the dispatch PC gets Outlook. The policy is ready when it has seen at least 30 sign-ins, would block 1% or fewer, and would block none of your top administrators.</div></li>
+      <li style="--d:3"><span class="track-when">Your team switches it on</span><div class="track-what">They leave out the emergency-access accounts and tell the help desk that day. From then on, Microsoft stops what the policy&nbsp;covers.</div></li>
     </ol></div></div></div>
 </section>
 <section class="sec deep">
@@ -68,28 +68,23 @@
 
 <section class="sec">
   <div class="wrap">
-    <div class="head"><h2>What it looks for</h2></div>
-    <table class="table table-pair">
-      <thead><tr><th scope="col">Check</th><th scope="col">What it looks for</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">The recommended set</th><td>Each recommended policy is enforced, enforced with exceptions, report-only, missing, or needs a license you don’t have. They’re grouped the way Microsoft groups its templates.</td></tr>
-        <tr><th scope="row">Gaps in what you have</th><td>Exclusion groups to review, MFA skipped at trusted locations, weaker options accepted for admins, a legacy sign-in block that covers only half, and policies that are off or duplicated</td></tr>
-        <tr><th scope="row">Strong sign-in</th><td>Phishing-resistant MFA for admins and for everyone, passkeys, text and phone-call codes still allowed, and protection when someone registers an MFA&nbsp;method</td></tr>
-        <tr><th scope="row">Devices and locations</th><td>App protection on phones, browser sessions on devices you don’t manage, device code flow, and sign-ins from outside your approved countries</td></tr>
-        <tr><th scope="row">Blocking too much</th><td>A policy that’s on and fails 10% or more of the sign-ins it applies to, or stops 5% or more of the people who signed&nbsp;in</td></tr>
-      </tbody>
-    </table>
+    <div class="head"><h2>What it looks for</h2><p>Pick a check. The policies are the ones in the live&nbsp;demo.</p></div>
+    <div class="explore" data-explore data-glow style="--n:5">
+      <section class="x-item"><h3><button type="button" id="x4-0" aria-controls="x4-0p"><span>The recommended set</span></button></h3><div class="x-panel" id="x4-0p" role="region" aria-labelledby="x4-0"><div><p class="x-lead">Each recommended policy is enforced, enforced with exceptions, report-only, missing, or needs a license you don’t&nbsp;have.</p><ul class="finds"><li class="f-high"><i aria-hidden="true"></i><span><strong>Require phishing-resistant MFA for administrators</strong><span>No policy does this yet</span></span><em>Missing</em></li><li class="f-medium"><i aria-hidden="true"></i><span><strong>Block legacy authentication</strong><span>It logs what it would do, and protects nothing</span></span><em>Report-only</em></li><li class="f-closed"><i aria-hidden="true"></i><span><strong>Require MFA for all users</strong><span>1 exception to review</span></span><em>Enforced</em></li></ul></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x4-1" aria-controls="x4-1p"><span>Gaps in what you have</span></button></h3><div class="x-panel" id="x4-1p" role="region" aria-labelledby="x4-1"><div><p class="x-lead">Exclusion groups to review, MFA skipped at trusted locations, weaker options accepted for admins, a legacy sign-in block that covers only half, and policies that are off or duplicated.</p><ul class="finds"><li class="f-medium"><i aria-hidden="true"></i><span><strong>Require MFA for Microsoft admin portals</strong><span>Enforced by two policies</span></span><em>2 exceptions</em></li><li class="f-medium"><i aria-hidden="true"></i><span><strong>Require MFA for guests</strong><span>Enforced by two policies</span></span><em>2 exceptions</em></li></ul></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x4-2" aria-controls="x4-2p"><span>Strong sign-in</span></button></h3><div class="x-panel" id="x4-2p" role="region" aria-labelledby="x4-2"><div><p class="x-lead">Phishing-resistant MFA for admins and for everyone, passkeys, text and phone-call codes still allowed, and protection when someone registers an MFA&nbsp;method.</p><ul class="finds"><li class="f-high"><i aria-hidden="true"></i><span><strong>Require phishing-resistant MFA for all users</strong><span>No policy does this yet</span></span><em>Missing</em></li><li class="f-high"><i aria-hidden="true"></i><span><strong>Protect security information registration</strong><span>No policy does this yet</span></span><em>Missing</em></li></ul></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x4-3" aria-controls="x4-3p"><span>Devices and locations</span></button></h3><div class="x-panel" id="x4-3p" role="region" aria-labelledby="x4-3"><div><p class="x-lead">App protection on phones, browser sessions on devices you don’t manage, device code flow, and sign-ins from outside your approved countries.</p><ul class="finds"><li class="f-medium"><i aria-hidden="true"></i><span><strong>Block device code flow</strong><span>Too few sign-ins to judge</span></span><em>Report-only</em></li><li class="f-high"><i aria-hidden="true"></i><span><strong>Block sign-ins from countries outside the approved list</strong><span>No policy does this yet</span></span><em>Missing</em></li></ul></div></div></section>
+      <section class="x-item"><h3><button type="button" id="x4-4" aria-controls="x4-4p"><span>Blocking too much</span></button></h3><div class="x-panel" id="x4-4p" role="region" aria-labelledby="x4-4"><div><p class="x-lead">A policy that’s on, and stops too many of the people it applies&nbsp;to.</p><dl class="facts"><div><dt>It fails</dt><dd>10% or more of the sign-ins it applies&nbsp;to</dd></div><div><dt>Or it stops</dt><dd>5% or more of the people who signed&nbsp;in</dd></div></dl></div></div></section>
+    </div>
   </div>
 </section>
 
-<section class="sec wash">
+<section class="sec">
   <div class="wrap">
-    <div class="open">
-      <h2>When a policy blocks too much</h2>
-      <div class="cols">
-        <p>The item says how many sign-ins failed and who was stopped. If people who should get in are being blocked, the advice is to put the policy back in report-only while you find the cause. Never delete&nbsp;it.</p>
-        <p>The next read checks again. The item leaves the list when the policy blocks less than those&nbsp;limits.</p>
-      </div>
+    <div class="head"><h2>When a policy blocks too much</h2></div>
+    <div class="shows shows-2" data-seq>
+      <article class="show" data-glow style="--d:0"><div><h3>Who was stopped</h3><p>The item says how many sign-ins failed, and who they were. If people who should get in are being blocked, the advice is to put the policy back in report-only while you find the cause. Never delete&nbsp;it.</p></div></article>
+      <article class="show" data-glow style="--d:1"><div><h3>When it’s settled</h3><p>The next check counts again. The item leaves the list once the policy fails fewer than 10% of its sign-ins and stops fewer than 5% of the&nbsp;people.</p></div></article>
     </div>
   </div>
 </section>
@@ -97,14 +92,14 @@
 <section class="sec">
   <div class="wrap">
     <div class="head"><h2>Short answers</h2></div>
-    <dl class="faq"><div><dt>Does it change our policies?</dt><dd>No. It reads them with Policy.Read.All and reads sign-ins with AuditLog.Read.All. Your team makes every&nbsp;change.</dd></div><div><dt>Which license do we need?</dt><dd>Entra ID P1, which comes with Business Premium and E3. Policies for risky sign-ins and risky users need Entra ID P2, and without it they show as needing a license.</dd></div><div><dt>Is every sign-in checked?</dt><dd>No. It reads a sample of up to 1,000 recent sign-ins and says how many each verdict rests on. A policy that saw fewer than 30 is marked too few to&nbsp;judge.</dd></div><div><dt>What about security defaults?</dt><dd>Nothing they do is wrong, but they can’t require phishing-resistant MFA, a managed device or a location. If your license includes Conditional Access, moving to it is an item on the list, with the steps to switch over in one sitting.</dd></div></dl>
+    <div class="faq"><div><details><summary>Does it change our policies?</summary><div><p>No. It reads them with Policy.Read.All and reads sign-ins with AuditLog.Read.All. Your team makes every&nbsp;change.</p></div></details><details><summary>Which license do we need?</summary><div><p>Entra ID P1, which comes with Business Premium and E3. Policies for risky sign-ins and risky users need Entra ID P2, and without it they show as needing a license.</p></div></details></div><div><details><summary>Is every sign-in checked?</summary><div><p>No. It reads a sample of up to 1,000 recent sign-ins and says how many each verdict rests on. A policy that saw fewer than 30 is marked too few to&nbsp;judge.</p></div></details><details><summary>What about security defaults?</summary><div><p>Nothing they do is wrong, but they can’t require phishing-resistant MFA, a managed device or a location. If your license includes Conditional Access, moving to it is an item on the list, with the steps to switch over in one sitting.</p></div></details></div></div>
   </div>
 </section>
 
-<section class="sec ask">
+<section class="ask ask-gate">
+  <picture class="ask-still" data-drift><source media="(max-width:760px)" srcset="/assets/img/close/gate-phone.webp" width="860" height="1372"><img src="/assets/img/close/gate.webp" width="2000" height="1030" alt="" loading="lazy" decoding="async"></picture>
   <div class="wrap">
-    <div><h2>Check your policies</h2><p>The demo shows every policy, and what it would block. A walkthrough takes 30 minutes.</p></div>
-    <p class="actions"><a class="btn btn-primary" href="/demo/compliance/?view=conditional-access">See it in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p>
+    <div class="ask-words"><h2>Check your policies</h2><p>The demo shows every policy, and what it would block. A walkthrough takes 30 minutes.</p><p class="actions"><a class="btn btn-primary" href="/demo/compliance/?view=conditional-access">See it in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p></div>
   </div>
 </section>
   </main>
@@ -124,6 +119,6 @@
       <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
     </div>
   </footer>
-  <script src="/script.js?v=8a435d45dd" defer></script>
+  <script src="/script.js?v=f00ca8056d" defer></script>
 </body>
 </html>

@@ -205,24 +205,62 @@
     seen.observe(shot);
   }
 
-  // A timeline: the line fills to the step being read, and the dot goes with it.
-  function trace(track) {
-    const items = all("li", track);
-    const fill = make("span", "track-fill", track), dot = make("span", "track-dot", track);
-    let now = -1;
-    followers.push(() => {
-      const box = track.getBoundingClientRect();
-      if (box.bottom < 0 || box.top > innerHeight) return;
-      let n = 0;
-      items.forEach((li, i) => { if (li.getBoundingClientRect().top <= innerHeight * .6) n = i; });
-      if (n === now) return;
-      now = n;
-      const y = items[n].offsetTop;
-      dot.style.transform = "translateY(" + y + "px)";
-      fill.style.height = y + "px";
-      items.forEach((li, i) => li.classList.toggle("now", i === n));
+  // A list to explore: on a wide screen one name is always picked and its panel shows beside the list; on a phone it folds.
+  const roomy = matchMedia("(min-width: 900px)"), mouse = matchMedia("(hover: hover) and (pointer: fine)");
+  function explore(root) {
+    const items = all(".x-item", root).map((el) => ({ button: el.querySelector("button"), panel: el.querySelector(".x-panel") }));
+    const pick = (n) => items.forEach(({ button, panel }, i) => { button.setAttribute("aria-expanded", String(i === n)); panel.classList.toggle("now", i === n); });
+    items.forEach(({ button }, i) => {
+      let soon = 0;
+      button.addEventListener("click", () => pick(!roomy.matches && button.getAttribute("aria-expanded") === "true" ? -1 : i));
+      button.addEventListener("pointerenter", (e) => { if (roomy.matches && mouse.matches && e.pointerType === "mouse") soon = setTimeout(() => pick(i), 130); });
+      button.addEventListener("pointerleave", () => clearTimeout(soon));
+      button.addEventListener("keydown", (e) => {
+        const to = { ArrowDown: i + 1, ArrowUp: i - 1, Home: 0, End: items.length - 1 }[e.key];
+        if (to === undefined || !items[to]) return;
+        e.preventDefault(); items[to].button.focus(); if (roomy.matches) pick(to);
+      });
     });
-    addEventListener("resize", () => { now = -1; });
+    pick(0);
+    root.classList.add("on");
+    roomy.addEventListener("change", () => { if (roomy.matches && !root.querySelector(".x-panel.now")) pick(0); });
+    // on paper everything is open
+    addEventListener("beforeprint", () => root.classList.remove("on"));
+    addEventListener("afterprint", () => root.classList.add("on"));
+  }
+
+  // One large sentence: its words light up as it comes up the window.
+  function say(el) {
+    const words = [];
+    const split = (node) => [...node.childNodes].forEach((n) => {
+      if (n.nodeType !== 3) return split(n);
+      const bits = document.createDocumentFragment();
+      n.data.split(/(\s+)/).forEach((w) => { if (!w.trim()) return bits.append(w); const s = make("span", "w", bits); s.textContent = w; words.push(s); });
+      n.replaceWith(bits);
+    });
+    split(el);
+    let done = 0;
+    followers.push(() => {
+      if (done === words.length) return;
+      const box = el.getBoundingClientRect(), n = Math.round(clamp((innerHeight * .9 - box.top) / (box.height + innerHeight * .3), 0, 1) * words.length);
+      for (; done < n; done++) words[done].classList.add("lit");
+    });
+  }
+
+  // The pointer carries a lantern over every surface.
+  const lantern = (el) => el.addEventListener("pointermove", (e) => {
+    const box = el.getBoundingClientRect();
+    el.style.setProperty("--mx", (e.clientX - box.left).toFixed(0) + "px");
+    el.style.setProperty("--my", (e.clientY - box.top).toFixed(0) + "px");
+  }, { passive: true });
+
+  // The picture a page closes on moves a little slower than the page.
+  function drift(el) {
+    followers.push(() => {
+      const box = el.getBoundingClientRect();
+      if (box.bottom < 0 || box.top > innerHeight) return;
+      el.style.setProperty("--drift", clamp((box.top + box.height / 2 - innerHeight / 2) / innerHeight, -1, 1).toFixed(3));
+    });
   }
 
   // Things that arrive once. Only what is still below the window waits, so nothing on screen ever disappears.
@@ -260,12 +298,15 @@
   const shown = (el) => !el.closest(".scene.on .scene-plain");
 
   all("[data-story]").forEach(guide);
+  all("[data-explore]").forEach(explore);
+  if (mouse.matches) all("[data-glow]").forEach(lantern);
   if (!still.matches) {
     all("[data-tour]").forEach(tour);
-    all("[data-track]").forEach(trace);
+    all("[data-say]").filter(shown).forEach(say);
+    all("[data-drift]").forEach(drift);
     // on a phone these are taller than the window, so a third of one would be a blank screen
     arrive(all("[data-flow], [data-seq]").filter(shown), innerWidth <= 960 ? .08 : .3, "wait", "go");
-    arrive(all(".sec .head, .sec .two > div, .row, .sec .after > .shot, .ask .wrap > *"), .1, "rise", "in");
+    arrive(all(".sec .head, .sec .two > div, .row, .sec .after > .shot, .ask-words, .board, .explore, .faq, .table, .side, .sky, .year").filter(shown), .06, "rise", "in");
     // A diagram that keeps moving does so only while it is on screen.
     const live = new IntersectionObserver((seen) => seen.forEach((e) => e.target.classList.toggle("live", e.isIntersecting)), { threshold: .15 });
     all("[data-live]").filter(shown).forEach((el) => live.observe(el));

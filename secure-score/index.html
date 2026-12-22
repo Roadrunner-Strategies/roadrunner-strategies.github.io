@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
   <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+  <link rel="stylesheet" href="/styles.css?v=f5f8c2dc06">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -41,41 +41,32 @@
   <main id="main">
 <section class="sec scene scene-row scene-pin scene-opens" aria-labelledby="h1" data-scene="row" data-src="/assets/scenes/row.js?v=edc1be7599">
   <div class="scene-track"><div class="scene-view">
-    <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">Microsoft Secure Score</h1><p>Secure Score ranks its own settings. RoadRunner Secure ranks them with everything&nbsp;else.</p><p class="actions"><a class="btn btn-primary" href="/demo/sources/?view=m365">See it in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>Which one comes first?</h2><p>This example has 172 things to fix. The red ones are flaws attackers are known to be&nbsp;using.</p></div><div class="d-beat" aria-hidden="true"><h2>The worst ones go first</h2><p>Settings worth points join everything from Entra&nbsp;ID, Defender, Intune, Azure and Active Directory on one&nbsp;list.</p></div><div class="d-beat" aria-hidden="true"><h2>Attackers start there too</h2><p>The first here is an old version of Cisco AnyConnect, with a flaw known to be used in ransomware.</p></div><div class="d-beat" aria-hidden="true"><h2>Your team fixes it first</h2><p>Each item has an owner and the steps. When a later read no longer finds it, the next one comes&nbsp;first.</p></div></div></div></div>
+    <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">Microsoft Secure Score</h1><p>Secure Score ranks its own settings. RoadRunner Secure ranks them with everything&nbsp;else.</p><p class="actions"><a class="btn btn-primary" href="/demo/sources/?view=m365">See it in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>Which one comes first?</h2><p>This example has 172 things to fix. The red ones are flaws attackers are known to be&nbsp;using.</p></div><div class="d-beat" aria-hidden="true"><h2>The worst ones go first</h2><p>Settings worth points join everything from Entra&nbsp;ID, Defender, Intune, Azure and Active Directory on one&nbsp;list.</p></div><div class="d-beat" aria-hidden="true"><h2>Attackers start there too</h2><p>The first here is an old version of Cisco AnyConnect, with a flaw known to be used in ransomware.</p></div><div class="d-beat" aria-hidden="true"><h2>Your team fixes it first</h2><p>Each item has an owner and the steps. When a later check no longer finds it, the next one comes&nbsp;first.</p></div></div></div></div>
     <div class="scene-labels" aria-hidden="true"><p class="t-count w-count"><b>172</b>things to&nbsp;fix</p><ul class="n-list w-list"><li><b>7</b> critical</li><li><b>21</b> high</li><li><b>85</b> medium</li><li><b>59</b> low</li></ul></div>
   </div></div>
-  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
-      <li><span class="track-when">Which one comes first?</span><div class="track-what">This example has 172 things to fix. Three are flaws attackers are known to be&nbsp;using.</div></li>
-      <li><span class="track-when">The worst ones go first</span><div class="track-what">Settings worth points join everything from Entra&nbsp;ID, Defender, Intune, Azure and Active Directory on one&nbsp;list.</div></li>
-      <li><span class="track-when">Attackers start there too</span><div class="track-what">The first here is an old version of Cisco AnyConnect, with a flaw known to be used in ransomware.</div></li>
-      <li><span class="track-when">Your team fixes it first</span><div class="track-what">Each item has an owner and the steps. When a later read no longer finds it, the next one comes&nbsp;first.</div></li>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-seq style="--n:4"><ol>
+      <li style="--d:0"><span class="track-when">Which one comes first?</span><div class="track-what">This example has 172 things to fix. Three are flaws attackers are known to be&nbsp;using.</div></li>
+      <li style="--d:1"><span class="track-when">The worst ones go first</span><div class="track-what">Settings worth points join everything from Entra&nbsp;ID, Defender, Intune, Azure and Active Directory on one&nbsp;list.</div></li>
+      <li style="--d:2"><span class="track-when">Attackers start there too</span><div class="track-what">The first here is an old version of Cisco AnyConnect, with a flaw known to be used in ransomware.</div></li>
+      <li style="--d:3"><span class="track-when">Your team fixes it first</span><div class="track-what">Each item has an owner and the steps. When a later check no longer finds it, the next one comes&nbsp;first.</div></li>
     </ol></div></div></div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="open">
-      <h2>One list, one order</h2>
-      <div class="cols">
-        <p>Secure Score covers Microsoft&nbsp;365 settings for mail, sharing, Teams and sign-in. Each one it raises becomes an item on the ranked list. Where RoadRunner Secure reads the same setting itself, you see one item, not&nbsp;two.</p>
-        <p>Each item takes its severity from the points it’s worth, and sits on the same list as everything else. In this example, a guest with an admin role comes well before a mail setting worth three&nbsp;points.</p>
-      </div>
-    </div>
-    <div class="after"><figure class="shot" data-name="Microsoft 365 settings">
-      <a href="/demo/sources/?view=m365" aria-label="Open this screen in the live demo"><picture><source media="(max-width:640px)" srcset="/assets/img/product/m365-phone-v172e.webp" width="390" height="760"><img src="/assets/img/product/m365-v172e.webp" width="1440" height="900" alt="The Microsoft 365 settings page: five new findings since the last run. A guest holds Privileged Role Administrator, a service principal holds Contributor on a whole subscription, two Secure Score settings are worth two and three points, and Teams meeting chat is open to unknown people." loading="lazy" decoding="async"></picture></a>
-      <figcaption>Two Secure Score settings joined the list, below a guest with an admin&nbsp;role.</figcaption>
-    </figure></div>
+    <h2>One list, one order</h2>
+    <p class="say" data-say>Each setting Secure Score raises becomes an item on the same list as everything else. <b>A guest with an admin role comes well before a mail setting worth three&nbsp;points.</b></p>
+    <div class="board" data-glow><ul class="finds"><li class="f-critical"><i aria-hidden="true"></i><span><strong>Shared admin account holds Global Administrator, with no MFA</strong><span>Read from Entra ID</span></span><em>Critical</em></li><li class="f-high"><i aria-hidden="true"></i><span><strong>A guest from a partner company holds an admin role</strong><span>Read from Entra ID</span></span><em>High</em></li><li class="f-medium"><i aria-hidden="true"></i><span><strong>A service can change a whole Azure subscription</strong><span>Read from Entra ID and Azure</span></span><em>Medium</em></li><li class="f-low"><i aria-hidden="true"></i><span><strong>SMTP AUTH isn’t disabled</strong><span>Read from Secure Score, 3 points</span></span><em>Low</em></li><li class="f-low"><i aria-hidden="true"></i><span><strong>Collaboration invitations can go to any domain</strong><span>Read from Secure Score, 2 points</span></span><em>Low</em></li></ul></div>
+    <p class="after">Five items from the live demo, in the order they rank. Where RoadRunner Secure reads the same setting itself, you see one item, not&nbsp;two.</p>
   </div>
 </section>
 
-<section class="sec wash">
+<section class="sec">
   <div class="wrap">
-    <div class="open">
-      <h2>Fixed means read again</h2>
-      <div class="cols">
-        <p>An item leaves the list when a later read no longer finds the problem. Saying it’s fixed doesn’t remove&nbsp;it.</p>
-        <p>Secure Score is in every Microsoft&nbsp;365 plan. Settings that need a license you don’t have show as not read, with the product they need. They never count as a&nbsp;pass.</p>
-      </div>
+    <div class="head"><h2>What your license covers</h2></div>
+    <div class="shows shows-2" data-seq>
+      <article class="show" data-glow style="--d:0"><div><h3>In every plan</h3><p>Secure Score is part of every Microsoft&nbsp;365 plan, so there’s nothing to buy. With Business Premium or E3, RoadRunner Secure reads what those plans include.</p></div></article>
+      <article class="show" data-glow style="--d:1"><div><h3>Never a free pass</h3><p>A setting that needs a license you don’t have shows as not read, with the product it needs. It never counts as a&nbsp;pass.</p></div></article>
     </div>
   </div>
 </section>
@@ -83,14 +74,14 @@
 <section class="sec">
   <div class="wrap">
     <div class="head"><h2>Short answers</h2></div>
-    <dl class="faq"><div><dt>Does it replace Secure Score?</dt><dd>No. It reads Secure Score and makes it one part of the ranked&nbsp;list.</dd></div><div><dt>Will our score go up?</dt><dd>When your team fixes settings that Secure Score counts, yes. The list puts the most severe problems first, so the first items aren’t always Secure Score settings.</dd></div><div><dt>Do we need E5?</dt><dd>No. It reads what Business Premium or E3 includes, and lists what would need&nbsp;more.</dd></div></dl>
+    <div class="faq faq-3"><div><details><summary>Does it replace Secure Score?</summary><div><p>No. It reads Secure Score and makes it one part of the ranked&nbsp;list.</p></div></details></div><div><details><summary>Will our score go up?</summary><div><p>When your team fixes settings that Secure Score counts, yes. The list puts the most severe problems first, so the first items aren’t always Secure Score settings.</p></div></details></div><div><details><summary>Do we need E5?</summary><div><p>No. It reads what Business Premium or E3 includes, and lists what would need&nbsp;more.</p></div></details></div></div>
   </div>
 </section>
 
-<section class="sec ask">
+<section class="ask ask-row">
+  <picture class="ask-still" data-drift><source media="(max-width:760px)" srcset="/assets/img/close/row-phone.webp" width="860" height="1372"><img src="/assets/img/close/row.webp" width="2000" height="1030" alt="" loading="lazy" decoding="async"></picture>
   <div class="wrap">
-    <div><h2>See the settings page</h2><p>The demo shows the Microsoft 365 settings it reads, each with its steps. A walkthrough takes 30 minutes.</p></div>
-    <p class="actions"><a class="btn btn-primary" href="/demo/sources/?view=m365">See it in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p>
+    <div class="ask-words"><h2>See the settings page</h2><p>The demo shows the Microsoft 365 settings it reads, each with its steps. A walkthrough takes 30 minutes.</p><p class="actions"><a class="btn btn-primary" href="/demo/sources/?view=m365">See it in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p></div>
   </div>
 </section>
   </main>
@@ -110,6 +101,6 @@
       <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
     </div>
   </footer>
-  <script src="/script.js?v=8a435d45dd" defer></script>
+  <script src="/script.js?v=f00ca8056d" defer></script>
 </body>
 </html>

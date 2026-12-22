@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=rr-logo-20260802-1">
   <link rel="preload" href="/assets/fonts/red-hat-display-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=15e8fe2a06">
+  <link rel="stylesheet" href="/styles.css?v=f5f8c2dc06">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -44,12 +44,12 @@
     <div class="scene-words"><div class="wrap"><div><div class="d-beat on"><h1 id="h1">CMMC Level 2 readiness</h1><p>Think of a wall with 110 stones, one for each requirement. This shows you which ones your Azure is still missing.</p><p class="actions"><a class="btn btn-primary" href="/demo/compliance/">See compliance in the&nbsp;demo</a></p></div><div class="d-beat" aria-hidden="true"><h2>35 stones are in place</h2><p>It reads the CMMC Level&nbsp;2 standard in Defender for Cloud, control by control. In this example, 35&nbsp;pass.</p></div><div class="d-beat" aria-hidden="true"><h2>27 places are open</h2><p>These controls fail. An attacker only needs one&nbsp;gap.</p></div><div class="d-beat" aria-hidden="true"><h2>48 stones wait for you</h2><p>They need evidence only your company has, such as a written policy. They never count as passing.</p></div><div class="d-beat" aria-hidden="true"><h2>Your team sets the stones</h2><p>Stone by stone. Each failing control points to the fix, and you add the evidence.</p></div><div class="d-beat" aria-hidden="true"><h2>An assessor decides</h2><p>This is readiness for your Azure subscriptions, not a certification. A person has to judge the evidence.</p></div></div></div></div>
     <div class="scene-labels" aria-hidden="true"><ul class="w-count"><li><b>0</b>in&nbsp;place</li><li><b>0</b>open</li><li><b>0</b>need evidence</li></ul></div>
   </div></div>
-  <div class="scene-plain"><div class="wrap"><div class="track" data-track><ol>
-      <li><span class="track-when">35 stones are in place</span><div class="track-what">It reads the CMMC Level&nbsp;2 standard in Defender for Cloud, control by control. In this example, 35&nbsp;pass.</div></li>
-      <li><span class="track-when">27 places are open</span><div class="track-what">These controls fail. An attacker only needs one&nbsp;gap.</div></li>
-      <li><span class="track-when">48 stones wait for you</span><div class="track-what">They need evidence only your company has, such as a written policy. They never count as passing.</div></li>
-      <li><span class="track-when">Your team sets the stones</span><div class="track-what">Stone by stone. Each failing control points to the fix, and you add the evidence.</div></li>
-      <li><span class="track-when">An assessor decides</span><div class="track-what">This is readiness for your Azure subscriptions, not a certification. A person has to judge the evidence.</div></li>
+  <div class="scene-plain"><div class="wrap"><div class="track" data-seq style="--n:5"><ol>
+      <li style="--d:0"><span class="track-when">35 stones are in place</span><div class="track-what">It reads the CMMC Level&nbsp;2 standard in Defender for Cloud, control by control. In this example, 35&nbsp;pass.</div></li>
+      <li style="--d:1"><span class="track-when">27 places are open</span><div class="track-what">These controls fail. An attacker only needs one&nbsp;gap.</div></li>
+      <li style="--d:2"><span class="track-when">48 stones wait for you</span><div class="track-what">They need evidence only your company has, such as a written policy. They never count as passing.</div></li>
+      <li style="--d:3"><span class="track-when">Your team sets the stones</span><div class="track-what">Stone by stone. Each failing control points to the fix, and you add the evidence.</div></li>
+      <li style="--d:4"><span class="track-when">An assessor decides</span><div class="track-what">This is readiness for your Azure subscriptions, not a certification. A person has to judge the evidence.</div></li>
     </ol></div></div></div>
 </section>
 <section class="sec deep">
@@ -69,38 +69,22 @@
 
 <section class="sec">
   <div class="wrap">
-    <div class="head"><h2>What it needs</h2></div>
-    <table class="table table-pair">
-      <thead><tr><th scope="col">You need</th><th scope="col">Why</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">A paid Defender plan</th><td>Regulatory compliance is a Defender for Cloud feature, and it needs a paid Defender plan on the subscription.</td></tr>
-        <tr><th scope="row">The standard assigned</th><td>Someone assigns the CMMC Level&nbsp;2 standard to your subscriptions in Defender for Cloud. Control results appear once it&nbsp;is.</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="sec wash">
-  <div class="wrap">
-    <div class="open">
-      <h2>Readiness, not certification</h2>
-      <div class="cols">
-        <p>RoadRunner Secure shows how ready you are and helps your team close the gaps. It doesn’t certify you, and it can’t tell you what an assessor will&nbsp;decide.</p>
-        <p>The standard covers your Azure subscriptions. Controls that depend on people and paperwork show as needing evidence, never as passing.</p>
-        <p>NIST&nbsp;SP&nbsp;800&#8209;171, NIST&nbsp;SP&nbsp;800&#8209;53 and the Microsoft cloud security benchmark show the same way when they’re assigned. The page also shows Intune device compliance and Conditional Access.</p>
-      </div>
+    <h2>Readiness, not certification</h2>
+    <p class="say" data-say>RoadRunner Secure shows how ready you are and helps your team close the gaps. <b>It doesn’t certify you, and it can’t tell you what an assessor will&nbsp;decide.</b></p>
+    <div class="cells" data-seq data-glow style="--cols:3;--last:1;--last2:2">
+      <div style="--d:0"><h3>What it covers</h3><p>Your Azure subscriptions. Controls that depend on people and paperwork show as needing evidence, never as passing.</p></div>
+      <div style="--d:1"><h3>What it needs</h3><p>A paid Defender for Cloud plan on the subscription, and the CMMC Level&nbsp;2 standard assigned to it. Control results appear once it&nbsp;is.</p></div>
+      <div style="--d:2"><h3>What else it shows</h3><p>NIST&nbsp;SP&nbsp;800&#8209;171, NIST&nbsp;SP&nbsp;800&#8209;53 and the Microsoft cloud security benchmark, when they’re assigned. Also Intune device compliance and Conditional Access.</p></div>
     </div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="open">
-      <h2>Evidence and packets</h2>
-      <div class="cols">
-        <p>Each of the 110 practices lists the evidence it needs. Your team uploads policies and records against it. Each file is fingerprinted on upload, a reviewer accepts it or asks for an update, and it’s due for renewal after a&nbsp;year.</p>
-        <p>The packet for your assessor comes as PDF, Word, Excel, HTML, CSV or JSON, and stays in your own storage. These evidence tools are in preview.</p>
-      </div>
+    <div class="head"><h2>Evidence and packets</h2><p>These evidence tools are in preview.</p></div>
+    <div class="shows shows-2" data-seq>
+      <article class="show" data-glow style="--d:0"><div><h3>Every practice has its evidence</h3><p>Each of the 110 practices lists what it needs, and your team uploads policies and records against&nbsp;it.</p></div><div class="show-it"><dl class="facts"><div><dt>On upload</dt><dd>Each file is fingerprinted</dd></div><div><dt>Review</dt><dd>A reviewer accepts it, or asks for an&nbsp;update</dd></div><div><dt>Renewal</dt><dd>Due after a&nbsp;year</dd></div></dl></div></article>
+      <article class="show" data-glow style="--d:1"><div><h3>A packet for your assessor</h3><p>It comes in the format they ask for, and stays in your own storage.</p></div><div class="show-it"><dl class="facts"><div><dt>To read</dt><dd>PDF, Word or&nbsp;HTML</dd></div><div><dt>To work with</dt><dd>Excel, CSV or&nbsp;JSON</dd></div><div><dt>Kept in</dt><dd>Your own Azure storage</dd></div></dl></div></article>
     </div>
   </div>
 </section>
@@ -108,14 +92,14 @@
 <section class="sec wash">
   <div class="wrap">
     <div class="head"><h2>Short answers</h2></div>
-    <dl class="faq"><div><dt>Does it work in GCC High?</dt><dd>Not yet. RoadRunner Secure runs on commercial Microsoft&nbsp;365 and Azure&nbsp;today.</dd></div><div><dt>Is a passing control enough?</dt><dd>No. A passing check is supporting evidence. Many practices also need a written policy or procedure, and the page shows&nbsp;which.</dd></div><div><dt>Does it fix anything?</dt><dd>No. It reads Defender for Cloud and changes nothing. Your team makes each change, and the next read shows whether the control now&nbsp;passes.</dd></div></dl>
+    <div class="faq faq-3"><div><details><summary>Does it work in GCC High?</summary><div><p>Not yet. RoadRunner Secure runs on commercial Microsoft&nbsp;365 and Azure&nbsp;today.</p></div></details></div><div><details><summary>Is a passing control enough?</summary><div><p>No. A passing check is supporting evidence. Many practices also need a written policy or procedure, and the page shows&nbsp;which.</p></div></details></div><div><details><summary>Does it fix anything?</summary><div><p>No. It reads Defender for Cloud and changes nothing. Your team makes each change, and the next check shows whether the control now&nbsp;passes.</p></div></details></div></div>
   </div>
 </section>
 
-<section class="sec ask">
+<section class="ask ask-wall">
+  <picture class="ask-still" data-drift><source media="(max-width:760px)" srcset="/assets/img/close/wall-phone.webp" width="860" height="1372"><img src="/assets/img/close/wall.webp" width="2000" height="1030" alt="" loading="lazy" decoding="async"></picture>
   <div class="wrap">
-    <div><h2>See the compliance page</h2><p>The demo shows CMMC Level 2, control by control. A walkthrough takes 30 minutes.</p></div>
-    <p class="actions"><a class="btn btn-primary" href="/demo/compliance/">See compliance in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p>
+    <div class="ask-words"><h2>See the compliance page</h2><p>The demo shows CMMC Level 2, control by control. A walkthrough takes 30 minutes.</p><p class="actions"><a class="btn btn-primary" href="/demo/compliance/">See compliance in the demo</a><a class="btn btn-line" href="/contact/">Book a walkthrough</a></p></div>
   </div>
 </section>
   </main>
@@ -135,6 +119,6 @@
       <p class="foot-marks">RoadRunner Secure is an independent product. It isn’t made, sponsored or endorsed by Microsoft. Microsoft, Active Directory, Azure, Defender, Entra, Exchange, Intune, Microsoft&nbsp;365, OneDrive, Sentinel, SharePoint and Teams are trademarks of the Microsoft group of companies.</p>
     </div>
   </footer>
-  <script src="/script.js?v=8a435d45dd" defer></script>
+  <script src="/script.js?v=f00ca8056d" defer></script>
 </body>
 </html>
